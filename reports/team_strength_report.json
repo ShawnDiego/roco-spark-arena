@@ -1,0 +1,384 @@
+{
+  "model": "configs/team_strength_model.json",
+  "features": [
+    "avg_hp",
+    "avg_attack",
+    "avg_defense",
+    "avg_spatk",
+    "avg_spdef",
+    "avg_speed",
+    "max_speed",
+    "min_speed",
+    "fast_count",
+    "bulky_count",
+    "sum_race_mean",
+    "type_diversity",
+    "offense_coverage",
+    "offense_mult_mean",
+    "weak_type_fraction",
+    "max_shared_weakness",
+    "resist_type_fraction",
+    "best_power_mean",
+    "avg_power_mean",
+    "stab_rate",
+    "status_move_rate",
+    "boss_blood_count"
+  ],
+  "valid_pearson": 0.3477225769914055,
+  "top": [
+    {
+      "rank": 1,
+      "team_id": "t-61760f5dc9",
+      "seed": 740045,
+      "predicted": 1.0001,
+      "sealed_test_winrate_rule": 0.85,
+      "members": [
+        {
+          "name": "瞌睡王",
+          "nature": "粗心",
+          "moves": [
+            "斩断",
+            "尾后针",
+            "精神扰乱",
+            "一拳"
+          ]
+        },
+        {
+          "name": "上岸蛙",
+          "nature": "聪明",
+          "moves": [
+            "鸣沙陷阱",
+            "双星",
+            "偷袭",
+            "心灵洞悉"
+          ]
+        },
+        {
+          "name": "卡洛儿",
+          "nature": "平和",
+          "moves": [
+            "潮涌",
+            "虫鸣",
+            "涌泉",
+            "水刃"
+          ]
+        },
+        {
+          "name": "圣剑侍从",
+          "nature": "悠闲",
+          "moves": [
+            "偷袭",
+            "脉冲光线",
+            "天光",
+            "防御"
+          ]
+        },
+        {
+          "name": "蹦蹦草",
+          "nature": "踏实",
+          "moves": [
+            "针刺射击",
+            "毒液渗透",
+            "刺藤",
+            "孢子"
+          ]
+        },
+        {
+          "name": "电球咩咩",
+          "nature": "焦虑",
+          "moves": [
+            "落雷",
+            "触底强击",
+            "碰爪",
+            "富养化"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "team_id": "t-091bb2af8c",
+      "seed": 740066,
+      "predicted": 0.9611,
+      "sealed_test_winrate_rule": 0.805,
+      "members": [
+        {
+          "name": "画间沉铁兽",
+          "nature": "忧郁",
+          "moves": [
+            "灵光",
+            "吞噬",
+            "回旋踢",
+            "先发制人"
+          ]
+        },
+        {
+          "name": "嗜波螺",
+          "nature": "害羞",
+          "moves": [
+            "械斗",
+            "泡沫",
+            "裂石",
+            "抛石"
+          ]
+        },
+        {
+          "name": "千棘盔",
+          "nature": "警惕",
+          "moves": [
+            "涌泉",
+            "许愿星",
+            "力量吞噬",
+            "晒太阳"
+          ]
+        },
+        {
+          "name": "蹦蹦花",
+          "nature": "勇敢",
+          "moves": [
+            "棘突",
+            "针刺射击",
+            "腐化",
+            "防反"
+          ]
+        },
+        {
+          "name": "怒目怂猫",
+          "nature": "焦虑",
+          "moves": [
+            "缠丝劲",
+            "偷袭",
+            "地刺",
+            "顶端优势"
+          ]
+        },
+        {
+          "name": "石冠王蜥",
+          "nature": "勇敢",
+          "moves": [
+            "地刺",
+            "石锁",
+            "碰爪",
+            "不动如山"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "team_id": "t-aa126f071e",
+      "seed": 740085,
+      "predicted": 0.9591,
+      "sealed_test_winrate_rule": 0.465,
+      "members": [
+        {
+          "name": "暮星辰",
+          "nature": "慎重",
+          "moves": [
+            "针状物",
+            "先发制人",
+            "翼击",
+            "错乱"
+          ]
+        },
+        {
+          "name": "寂灭骨龙",
+          "nature": "莽撞",
+          "moves": [
+            "偷袭",
+            "坟场搏击",
+            "吹炎",
+            "龙吼"
+          ]
+        },
+        {
+          "name": "窃光蚊",
+          "nature": "胆小",
+          "moves": [
+            "迫害",
+            "倾泻",
+            "跌落",
+            "先发制人"
+          ]
+        },
+        {
+          "name": "秩序鱿墨",
+          "nature": "莽撞",
+          "moves": [
+            "诋毁",
+            "气势一击",
+            "勾魂",
+            "幻象"
+          ]
+        },
+        {
+          "name": "斑斑",
+          "nature": "警惕",
+          "moves": [
+            "午夜噪音",
+            "阻断",
+            "先发制人",
+            "跌落"
+          ]
+        },
+        {
+          "name": "喵呜",
+          "nature": "悠闲",
+          "moves": [
+            "斩断",
+            "光能聚集",
+            "移花接木",
+            "精神扰乱"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "team_id": "t-f56953e379",
+      "seed": 740357,
+      "predicted": 0.9575,
+      "sealed_test_winrate_rule": 0.52,
+      "members": [
+        {
+          "name": "星光狮",
+          "nature": "理性",
+          "moves": [
+            "背袭",
+            "影袭",
+            "强制重启",
+            "过曝"
+          ]
+        },
+        {
+          "name": "尖角蜘蛛",
+          "nature": "坦率",
+          "moves": [
+            "毒针",
+            "落星",
+            "毒泡泡",
+            "毒囊"
+          ]
+        },
+        {
+          "name": "幽冥眼",
+          "nature": "慎重",
+          "moves": [
+            "幽灵爆发",
+            "栽赃",
+            "引燃",
+            "鬼火"
+          ]
+        },
+        {
+          "name": "怖须菇",
+          "nature": "踏实",
+          "moves": [
+            "触底强击",
+            "先发制人",
+            "幻象",
+            "花炮"
+          ]
+        },
+        {
+          "name": "武者鸡",
+          "nature": "稳重",
+          "moves": [
+            "落石",
+            "回旋踢",
+            "倾泻",
+            "啄击"
+          ]
+        },
+        {
+          "name": "黑羽夫人",
+          "nature": "急躁",
+          "moves": [
+            "气泡",
+            "翼击",
+            "鸣叫",
+            "锐利眼神"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "team_id": "t-20de7b6746",
+      "seed": 740126,
+      "predicted": 0.9468,
+      "sealed_test_winrate_rule": 0.605,
+      "members": [
+        {
+          "name": "柴渣虫",
+          "nature": "懒散",
+          "moves": [
+            "倾泻",
+            "高温回火",
+            "防御",
+            "火焰护盾"
+          ]
+        },
+        {
+          "name": "魔草巫灵",
+          "nature": "调皮",
+          "moves": [
+            "坍缩",
+            "花香",
+            "应激反应",
+            "先发制人"
+          ]
+        },
+        {
+          "name": "红绒十字",
+          "nature": "莽撞",
+          "moves": [
+            "热气",
+            "飞吻",
+            "摇篮曲",
+            "天光"
+          ]
+        },
+        {
+          "name": "嗜波螺",
+          "nature": "坦率",
+          "moves": [
+            "械斗",
+            "水光冲击",
+            "岩土暴击",
+            "践踏"
+          ]
+        },
+        {
+          "name": "花怨鳗",
+          "nature": "勇敢",
+          "moves": [
+            "藤绞",
+            "蓄能轰击",
+            "热身运动",
+            "岩土暴击"
+          ]
+        },
+        {
+          "name": "仪式之星",
+          "nature": "急躁",
+          "moves": [
+            "空间压迫",
+            "抛石",
+            "陨石",
+            "灵光"
+          ]
+        }
+      ]
+    }
+  ],
+  "confirmation_on_previous_100": {
+    "opponent_seed_range": "30000-30099",
+    "battle_seed_range": "20260-20359",
+    "selected_seed": 740045,
+    "rule_vs_rule_winrate": 0.81,
+    "team_policy_vs_rule_winrate": 0.97,
+    "official_team_rule_vs_rule_winrate": 0.55,
+    "official_team_team_policy_vs_rule_winrate": 0.71
+  }
+}
