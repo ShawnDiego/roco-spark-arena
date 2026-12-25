@@ -1,0 +1,1050 @@
+{
+ "schema_version": 2,
+ "source": "当前版本 BATTLE_TYPE_CONF + PVP_CONF + BATTLE_CONF（E0）",
+ "note": "modes=模式 profile（引擎按 profile 初始化，build_db 兼容格式）；battle_types=官方 33 战斗类型全表。can_use_item：BATTLE_CONF 无 can_useitem_or_not 字段 → false；round_select_timeout 回退 round_pet_timeout=35。",
+ "counts": {
+  "battle_types": 33,
+  "modes": 10
+ },
+ "modes": [
+  {
+   "pvp_mode_id": "1001",
+   "name_zh": "闪耀大赛",
+   "team_num": 6,
+   "battle_config_id": 340001,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 4,
+    "enemy_available_hp": 4,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 1001,
+    "sequence": 3,
+    "name": "闪耀大赛",
+    "des": "来标准对战磨练战斗技巧吧！",
+    "npcid": 4100006,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10192.10192'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_biaozhun.img_biaozhun'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_duizhan_png.img_duizhan_png'",
+    "icon_color": "dc9827",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_Light.img_Light'",
+    "award_list": [
+     {
+      "Type": 2,
+      "award": 1
+     }
+    ],
+    "time": 30,
+    "battle_config": 340001,
+    "team_type": 5,
+    "air_wall": 81030007,
+    "hide_npc_area": 411030009,
+    "teleport": 1002,
+    "team_num": 6,
+    "rule_list": [
+     {}
+    ]
+   }
+  },
+  {
+   "pvp_mode_id": "2001",
+   "name_zh": "命运对决",
+   "team_num": 6,
+   "battle_config_id": 340002,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 4,
+    "enemy_available_hp": 4,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 2001,
+    "sequence": 4,
+    "name": "命运对决",
+    "des": "使用随机精灵与技能进行对战！",
+    "npcid": 2201631,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10084.10084'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_suiji.img_suiji'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_suiji_png.img_suiji_png'",
+    "icon_color": "8d73bd",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_Phantom.img_Phantom'",
+    "award_list": [
+     {
+      "Type": 2,
+      "award": 1
+     }
+    ],
+    "time": 150,
+    "battle_config": 340002,
+    "team_type": 6,
+    "air_wall": 81030002,
+    "teleport": 1004,
+    "team_num": 6
+   }
+  },
+  {
+   "pvp_mode_id": "3001",
+   "name_zh": "激流对决",
+   "team_num": 6,
+   "battle_config_id": 340003,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 4,
+    "enemy_available_hp": 4,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 3001,
+    "sequence": 5,
+    "name": "激流对决",
+    "des": "使用水系精灵进行对战！",
+    "npcid": 4100003,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10193.10193'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_shui.img_shui'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_shui_png.img_shui_png'",
+    "icon_color": "65aaff",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_water.img_water'",
+    "award_list": [
+     {
+      "Type": 2,
+      "award": 1
+     }
+    ],
+    "time": 30,
+    "battle_config": 340003,
+    "team_type": 3,
+    "air_wall": 81030003,
+    "team_num": 6
+   }
+  },
+  {
+   "pvp_mode_id": "4001",
+   "name_zh": "虫虫对决",
+   "team_num": 6,
+   "battle_config_id": 340004,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 4,
+    "enemy_available_hp": 4,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 4001,
+    "sequence": 6,
+    "name": "虫虫对决",
+    "des": "使用虫系精灵进行对战！",
+    "npcid": 4100004,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10087.10087'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_chong.img_chong'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_chongxi_png.img_chongxi_png'",
+    "icon_color": "9fcc35",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_Bug.img_Bug'",
+    "award_list": [
+     {
+      "Type": 2,
+      "award": 1
+     }
+    ],
+    "time": 30,
+    "battle_config": 340004,
+    "team_type": 4,
+    "air_wall": 81030004,
+    "team_num": 6
+   }
+  },
+  {
+   "pvp_mode_id": "5001",
+   "name_zh": "闪耀大赛",
+   "team_num": 6,
+   "battle_config_id": 340005,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 4,
+    "enemy_available_hp": 4,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 5001,
+    "sequence": 1,
+    "name": "闪耀大赛",
+    "des": "排位赛",
+    "npcid": 4100006,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10131.10131'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_pvp.img_pvp'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_duizhan_png.img_duizhan_png'",
+    "icon_color": "dc9827",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_pvp.img_pvp'",
+    "award_list": [
+     {
+      "Type": 1,
+      "award": 110003
+     },
+     {
+      "Type": 1,
+      "award": 110001
+     },
+     {
+      "Type": 2,
+      "award": 74
+     }
+    ],
+    "time": 30,
+    "battle_config": 340005,
+    "team_type": 5,
+    "air_wall": 81030007,
+    "hide_npc_area": 411030009,
+    "teleport": 1001,
+    "is_show": true,
+    "team_num": 6,
+    "pvp_rank_is_open_limit_fantastic": 1,
+    "rule_list": [
+     {}
+    ],
+    "pvp_rank_is_open_limit_pet_skill": 1
+   }
+  },
+  {
+   "pvp_mode_id": "6001",
+   "name_zh": "极速对决",
+   "team_num": 3,
+   "battle_config_id": 340006,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 3,
+    "enemy_available_hp": 3,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 6001,
+    "sequence": 2,
+    "name": "极速对决",
+    "des": "来极速对决磨练战斗技巧吧！",
+    "npcid": 4100008,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10118.10118'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_3v3.img_3v3'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_3v3_png.img_3v3_png'",
+    "icon_color": "4cb1d6",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_cao.img_cao'",
+    "award_list": [
+     {
+      "Type": 2,
+      "award": 1
+     }
+    ],
+    "time": 30,
+    "battle_config": 340006,
+    "team_type": 10,
+    "air_wall": 81030005,
+    "teleport": 1002,
+    "team_num": 3,
+    "rule_list": [
+     {}
+    ]
+   }
+  },
+  {
+   "pvp_mode_id": "7001",
+   "name_zh": "极速对决",
+   "team_num": 3,
+   "battle_config_id": 340008,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 2,
+    "enemy_available_hp": 2,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 7001,
+    "sequence": 7,
+    "name": "极速对决",
+    "des": "携带3只首领血脉精灵进行对决！",
+    "npcid": 4100009,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10192.10192'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_3v3.img_3v3'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_pvpsuiji_png.img_pvpsuiji_png'",
+    "icon_color": "433f84",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_cao.img_cao'",
+    "time": 30,
+    "battle_config": 340008,
+    "team_type": 12,
+    "air_wall": 81030005,
+    "teleport": 1002,
+    "is_show": true,
+    "team_num": 3,
+    "rule_tips": "双方拥有2点魔力，可上阵3只精灵，每只精灵必须为首领血脉。",
+    "rule_num": 3,
+    "rule_list": [
+     {
+      "rule": 3,
+      "para": [
+       19
+      ]
+     },
+     {
+      "rule": 1,
+      "para": [
+       3001,
+       3002,
+       3003,
+       3004,
+       3005,
+       3006,
+       3007,
+       3010,
+       3011,
+       3012,
+       3014,
+       3015,
+       3016,
+       3017,
+       3018,
+       3019,
+       3025,
+       3028,
+       3029,
+       3030,
+       3031,
+       3032,
+       3033,
+       3036,
+       3037,
+       3039,
+       3058,
+       3059,
+       3062,
+       3063,
+       3064,
+       3070,
+       3071,
+       3103,
+       3104,
+       3105,
+       3109,
+       3110,
+       3111,
+       3115,
+       3116,
+       3117,
+       3121,
+       3122,
+       3123,
+       3148,
+       3149,
+       3150,
+       3157,
+       3188,
+       3189,
+       3211,
+       3250,
+       3251,
+       3252,
+       3279,
+       3280,
+       3281,
+       3282,
+       3283,
+       3284,
+       3285,
+       3286,
+       3287,
+       3297,
+       3298,
+       3299,
+       3300,
+       3301,
+       3302,
+       3303,
+       3304,
+       3305,
+       3307,
+       3308,
+       3330,
+       3331,
+       3332,
+       3357,
+       3358,
+       3359,
+       3373,
+       3374,
+       3375,
+       3376,
+       3377,
+       3412,
+       3448,
+       3449,
+       3450,
+       3451,
+       3452,
+       3453,
+       3475,
+       3476,
+       3477,
+       3483,
+       3486,
+       3490,
+       3491,
+       3495,
+       3496,
+       3497,
+       3498,
+       3533,
+       3545,
+       3546,
+       3550,
+       3551,
+       3552,
+       3553,
+       3554,
+       3555,
+       3556,
+       3557,
+       3558,
+       3559,
+       3568,
+       3569,
+       3742,
+       5001,
+       5002,
+       5003,
+       5004,
+       5005,
+       5006,
+       5007,
+       5008,
+       5009,
+       5010,
+       5011,
+       5012,
+       5013,
+       5014,
+       5015,
+       5016,
+       5017,
+       5018,
+       5019,
+       5020,
+       5021,
+       5022,
+       5023,
+       5024,
+       5025,
+       5026,
+       5027,
+       5028,
+       5029,
+       5030,
+       5031,
+       5032,
+       5033,
+       5034,
+       5035,
+       5036,
+       5037,
+       5038,
+       5039,
+       5040,
+       5041,
+       5042,
+       5043,
+       5044,
+       5045,
+       5046,
+       5047,
+       5048,
+       5049,
+       5050,
+       5051,
+       5052,
+       5053,
+       5054,
+       5055,
+       5056,
+       5057,
+       5059,
+       5060,
+       5061,
+       5062
+      ]
+     }
+    ],
+    "start_time": "2026-07-27 04:00:00",
+    "end_time": "2026-08-10 03:59:59"
+   }
+  },
+  {
+   "pvp_mode_id": "8001",
+   "name_zh": "极速对决",
+   "team_num": 3,
+   "battle_config_id": 340009,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 2,
+    "enemy_available_hp": 2,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 35,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 8001,
+    "sequence": 8,
+    "name": "极速对决",
+    "des": "至少携带1只魔力猫，水灵，火神进行对决！",
+    "npcid": 4100012,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10118.10118'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_3v3.img_3v3'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_pvpsuiji_png.img_pvpsuiji_png'",
+    "icon_color": "433f84",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_cao.img_cao'",
+    "time": 30,
+    "battle_config": 340009,
+    "team_type": 13,
+    "air_wall": 81030005,
+    "teleport": 1002,
+    "is_show": true,
+    "team_num": 3,
+    "rule_tips": "双方拥有2点魔力，可上阵3只精灵，至少携带一只魔力猫，水灵，火神。",
+    "rule_num": 1,
+    "rule_list": [
+     {
+      "rule": 1,
+      "para": [
+       3001,
+       3002,
+       3003,
+       3005,
+       3006,
+       3007,
+       3032,
+       3033,
+       3025,
+       5003,
+       5010,
+       5017,
+       5061
+      ]
+     }
+    ],
+    "start_time": "2026-08-17 04:00:00",
+    "end_time": "2026-08-31 03:59:59"
+   }
+  },
+  {
+   "pvp_mode_id": "9001",
+   "name_zh": "命运对决",
+   "team_num": 3,
+   "battle_config_id": 340010,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 2,
+    "enemy_available_hp": 2,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 20,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 9001,
+    "sequence": 9,
+    "name": "命运对决",
+    "des": "使用3只随机精灵进行对决！",
+    "npcid": 4100013,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10084.10084'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_3v3.img_3v3'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_pvpsuiji_png.img_pvpsuiji_png'",
+    "icon_color": "433f84",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_cao.img_cao'",
+    "time": 60,
+    "battle_config": 340010,
+    "team_type": 14,
+    "air_wall": 81030005,
+    "teleport": 1002,
+    "is_show": true,
+    "team_num": 3,
+    "rule_num": 3,
+    "start_time": "2026-12-07 04:00:00",
+    "end_time": "2026-12-21 03:59:59"
+   }
+  },
+  {
+   "pvp_mode_id": "10001",
+   "name_zh": "奇异对决",
+   "team_num": 3,
+   "battle_config_id": 340011,
+   "battle": {
+    "max_round": 50,
+    "player_available_hp": 2,
+    "enemy_available_hp": 2,
+    "can_switch": true,
+    "can_escape": true,
+    "can_use_item": false,
+    "round_select_timeout": 15,
+    "is_mark_close": false
+   },
+   "raw": {
+    "id": 10001,
+    "sequence": 10,
+    "name": "奇异对决",
+    "des": "携带3只奇异或污染血脉精灵进行对决！",
+    "npcid": 4100014,
+    "npc_icon": "PaperSprite'/Game/NewRoco/Modules/System/BigMap/Raw/Atlas/WorldMapNpc/Frames/10080.10080'",
+    "banner": "PaperSprite'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/PVP/img_3v3.img_3v3'",
+    "icon": "PaperSprite'/Game/NewRoco/Modules/System/PetUI/Raw/Impression/Frames/img_pvpsuiji_png.img_pvpsuiji_png'",
+    "icon_color": "433f84",
+    "ticket_stub": "Texture2D'/Game/NewRoco/Modules/System/MagicManual/Raw/MagicManual/Textures/TitleBg/img_cao.img_cao'",
+    "time": 30,
+    "battle_config": 340011,
+    "team_type": 15,
+    "air_wall": 81030005,
+    "teleport": 1002,
+    "team_num": 3,
+    "rule_tips": "双方拥有2点魔力，可上阵3只精灵，每只精灵必须为奇异血脉或者污染血脉。",
+    "rule_num": 3,
+    "rule_list": [
+     {
+      "rule": 3,
+      "para": [
+       23,
+       24
+      ]
+     }
+    ],
+    "start_time": "2030-09-21 04:00:00",
+    "end_time": "2030-10-05 03:59:59"
+   }
+  }
+ ],
+ "battle_types": [
+  {
+   "battle_type": 1,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 1,
+    "battle_type": 1,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 2,
+   "name_zh": "切磋",
+   "raw": {
+    "ID": 2,
+    "battle_type": 2,
+    "player_team_type": 1,
+    "name": "切磋",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 3,
+   "name_zh": "首领战",
+   "raw": {
+    "ID": 3,
+    "battle_type": 3,
+    "name": "首领战",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 4,
+   "name_zh": "切磋",
+   "raw": {
+    "ID": 4,
+    "battle_type": 4,
+    "name": "切磋",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 5,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 5,
+    "battle_type": 5,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 6,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 6,
+    "battle_type": 6,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 8,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 8,
+    "battle_type": 8,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 9,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 9,
+    "battle_type": 9,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 10,
+   "name_zh": "首领战",
+   "raw": {
+    "ID": 10,
+    "battle_type": 10,
+    "name": "首领战",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 11,
+   "name_zh": "稀兽花种挑战",
+   "raw": {
+    "ID": 11,
+    "battle_type": 11,
+    "name": "稀兽花种挑战",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 12,
+   "name_zh": "传说精灵挑战",
+   "raw": {
+    "ID": 12,
+    "battle_type": 12,
+    "name": "传说精灵挑战",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 13,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 13,
+    "battle_type": 13,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 15,
+   "name_zh": "闪耀大赛",
+   "raw": {
+    "ID": 15,
+    "battle_type": 15,
+    "player_team_type": 2,
+    "name": "闪耀大赛",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 16,
+   "name_zh": "命运对决",
+   "raw": {
+    "ID": 16,
+    "battle_type": 16,
+    "player_team_type": 6,
+    "name": "命运对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 17,
+   "name_zh": "激流对决",
+   "raw": {
+    "ID": 17,
+    "battle_type": 17,
+    "player_team_type": 3,
+    "name": "激流对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 18,
+   "name_zh": "虫虫对决",
+   "raw": {
+    "ID": 18,
+    "battle_type": 18,
+    "player_team_type": 4,
+    "name": "虫虫对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 19,
+   "name_zh": "剧情战斗",
+   "raw": {
+    "ID": 19,
+    "battle_type": 19,
+    "name": "剧情战斗",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 20,
+   "name_zh": "剧情战斗",
+   "raw": {
+    "ID": 20,
+    "battle_type": 20,
+    "name": "剧情战斗",
+    "is_watch_battle": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 21,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 21,
+    "battle_type": 21,
+    "name": "战斗",
+    "is_watch_battle": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 22,
+   "name_zh": "闪耀大赛",
+   "raw": {
+    "ID": 22,
+    "battle_type": 22,
+    "player_team_type": 5,
+    "name": "闪耀大赛",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 25,
+   "name_zh": "极速对决",
+   "raw": {
+    "ID": 25,
+    "battle_type": 25,
+    "player_team_type": 10,
+    "name": "极速对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 27,
+   "name_zh": "星光对决",
+   "raw": {
+    "ID": 27,
+    "battle_type": 27,
+    "name": "星光对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 29,
+   "name_zh": "剧情战斗",
+   "raw": {
+    "ID": 29,
+    "battle_type": 29,
+    "name": "剧情战斗",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 30,
+   "name_zh": "剧情战斗",
+   "raw": {
+    "ID": 30,
+    "battle_type": 30,
+    "name": "剧情战斗",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 31,
+   "name_zh": "剧情战斗",
+   "raw": {
+    "ID": 31,
+    "battle_type": 31,
+    "name": "剧情战斗",
+    "is_watch_battle": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 33,
+   "name_zh": "领地试炼",
+   "raw": {
+    "ID": 33,
+    "battle_type": 33,
+    "name": "领地试炼",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 34,
+   "name_zh": "战斗",
+   "raw": {
+    "ID": 34,
+    "battle_type": 34,
+    "name": "战斗",
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 35,
+   "name_zh": "吓人箱",
+   "raw": {
+    "ID": 35,
+    "battle_type": 35,
+    "name": "吓人箱",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 38,
+   "name_zh": "噩梦挑战",
+   "raw": {
+    "ID": 38,
+    "battle_type": 38,
+    "name": "噩梦挑战",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true,
+    "succession_buff": 1
+   }
+  },
+  {
+   "battle_type": 39,
+   "name_zh": "极速对决",
+   "raw": {
+    "ID": 39,
+    "battle_type": 39,
+    "player_team_type": 12,
+    "name": "极速对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 40,
+   "name_zh": "极速对决",
+   "raw": {
+    "ID": 40,
+    "battle_type": 40,
+    "player_team_type": 13,
+    "name": "极速对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 44,
+   "name_zh": "极速对决",
+   "raw": {
+    "ID": 44,
+    "battle_type": 44,
+    "player_team_type": 14,
+    "name": "极速对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  },
+  {
+   "battle_type": 45,
+   "name_zh": "极速对决",
+   "raw": {
+    "ID": 45,
+    "battle_type": 45,
+    "player_team_type": 15,
+    "name": "极速对决",
+    "is_watch_battle": true,
+    "is_show_information": true,
+    "is_show_battle_type": true
+   }
+  }
+ ]
+}

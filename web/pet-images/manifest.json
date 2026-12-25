@@ -1,0 +1,3578 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-25T09:34:19.910132+00:00",
+ "source_index": "https://raw.githubusercontent.com/qaqdeyan/Rczs/main/site/pokedex.json",
+ "source_index_updated_at": "2026-11-17T14:40:39.486540+00:00",
+ "source_license": "Community text CC BY-NC-SA 4.0; artwork belongs to respective rights holders",
+ "upstream": "https://github.com/JayeGT002/rocom-wiki-data",
+ "note": "Pet artwork belongs to Tencent / Morefun and is not covered by the code MIT license.",
+ "avatars": {
+  "3001": {
+   "file": "avatar/3001.png",
+   "match": "petbase_id",
+   "source_name": "喵喵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%96%B5%E5%96%B5"
+  },
+  "3002": {
+   "file": "avatar/3002.png",
+   "match": "petbase_id",
+   "source_name": "水蓝蓝",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%B4%E8%93%9D%E8%93%9D"
+  },
+  "3003": {
+   "file": "avatar/3003.png",
+   "match": "petbase_id",
+   "source_name": "火花",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E8%8A%B1"
+  },
+  "3004": {
+   "file": "avatar/3004.png",
+   "match": "petbase_id",
+   "source_name": "迪莫",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%BF%AA%E8%8E%AB"
+  },
+  "3005": {
+   "file": "avatar/3005.png",
+   "match": "petbase_id",
+   "source_name": "水灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%B4%E7%81%B5"
+  },
+  "3006": {
+   "file": "avatar/3006.png",
+   "match": "petbase_id",
+   "source_name": "火神",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E7%A5%9E"
+  },
+  "3007": {
+   "file": "avatar/3007.png",
+   "match": "petbase_id",
+   "source_name": "魔力猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AD%94%E5%8A%9B%E7%8C%AB"
+  },
+  "3008": {
+   "file": "avatar/3008.png",
+   "match": "petbase_id",
+   "source_name": "草头鸭",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8D%89%E5%A4%B4%E9%B8%AD"
+  },
+  "3010": {
+   "file": "avatar/3010.png",
+   "match": "petbase_id",
+   "source_name": "恶魔叮",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%81%B6%E9%AD%94%E5%8F%AE"
+  },
+  "3011": {
+   "file": "avatar/3011.png",
+   "match": "petbase_id",
+   "source_name": "恶魔狼",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%81%B6%E9%AD%94%E7%8B%BC"
+  },
+  "3012": {
+   "file": "avatar/3012.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3013": {
+   "file": "avatar/3013.png",
+   "match": "petbase_id",
+   "source_name": "铠甲虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%93%A0%E7%94%B2%E8%99%AB"
+  },
+  "3014": {
+   "file": "avatar/3014.png",
+   "match": "petbase_id",
+   "source_name": "阿米亚特",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%98%BF%E7%B1%B3%E4%BA%9A%E7%89%B9"
+  },
+  "3015": {
+   "file": "avatar/3015.png",
+   "match": "petbase_id",
+   "source_name": "阿米樱",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%98%BF%E7%B1%B3%E6%A8%B1"
+  },
+  "3016": {
+   "file": "avatar/3016.png",
+   "match": "petbase_id",
+   "source_name": "罗隐",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BD%97%E9%9A%90"
+  },
+  "3017": {
+   "file": "avatar/3017.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦种子（海神球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E7%A7%8D%E5%AD%90%EF%BC%88%E6%B5%B7%E7%A5%9E%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3018": {
+   "file": "avatar/3018.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦草（海神球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8D%89%EF%BC%88%E6%B5%B7%E7%A5%9E%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3019": {
+   "file": "avatar/3019.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦花（海神球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8A%B1%EF%BC%88%E6%B5%B7%E7%A5%9E%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3020": {
+   "file": "avatar/3020.png",
+   "match": "petbase_id",
+   "source_name": "地鼠（枯水期的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%B0%E9%BC%A0%EF%BC%88%E6%9E%AF%E6%B0%B4%E6%9C%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3021": {
+   "file": "avatar/3021.png",
+   "match": "petbase_id",
+   "source_name": "遁鼠（枯水期的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%81%81%E9%BC%A0%EF%BC%88%E6%9E%AF%E6%B0%B4%E6%9C%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3022": {
+   "file": "avatar/3022.png",
+   "match": "petbase_id",
+   "source_name": "遁地鼠（枯水期的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%81%81%E5%9C%B0%E9%BC%A0%EF%BC%88%E6%9E%AF%E6%B0%B4%E6%9C%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3025": {
+   "file": "avatar/3025.png",
+   "match": "petbase_id",
+   "source_name": "喵呜",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%96%B5%E5%91%9C"
+  },
+  "3026": {
+   "file": "avatar/3026.png",
+   "match": "petbase_id",
+   "source_name": "绿草精灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%BF%E8%8D%89%E7%B2%BE%E7%81%B5"
+  },
+  "3027": {
+   "file": "avatar/3027.png",
+   "match": "petbase_id",
+   "source_name": "蒲公英娃娃",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%92%B2%E5%85%AC%E8%8B%B1%E5%A8%83%E5%A8%83"
+  },
+  "3028": {
+   "file": "avatar/3028.png",
+   "match": "petbase_id",
+   "source_name": "冬羽雀",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%AC%E7%BE%BD%E9%9B%80"
+  },
+  "3029": {
+   "file": "avatar/3029.png",
+   "match": "petbase_id",
+   "source_name": "奇丽草",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%87%E4%B8%BD%E8%8D%89"
+  },
+  "3030": {
+   "file": "avatar/3030.png",
+   "match": "petbase_id",
+   "source_name": "奇丽叶",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%87%E4%B8%BD%E5%8F%B6"
+  },
+  "3031": {
+   "file": "avatar/3031.png",
+   "match": "petbase_id",
+   "source_name": "奇丽花",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%87%E4%B8%BD%E8%8A%B1"
+  },
+  "3032": {
+   "file": "avatar/3032.png",
+   "match": "petbase_id",
+   "source_name": "焰火",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%84%B0%E7%81%AB"
+  },
+  "3033": {
+   "file": "avatar/3033.png",
+   "match": "petbase_id",
+   "source_name": "波波拉",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B3%A2%E6%B3%A2%E6%8B%89"
+  },
+  "3034": {
+   "file": "avatar/3034.png",
+   "match": "petbase_id",
+   "source_name": "蒲公英",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%92%B2%E5%85%AC%E8%8B%B1"
+  },
+  "3035": {
+   "file": "avatar/3035.png",
+   "match": "petbase_id",
+   "source_name": "魔草巫灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AD%94%E8%8D%89%E5%B7%AB%E7%81%B5"
+  },
+  "3036": {
+   "file": "avatar/3036.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（紧实的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E7%B4%A7%E5%AE%9E%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3037": {
+   "file": "avatar/3037.png",
+   "match": "petbase_id",
+   "source_name": "岚鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B2%9A%E9%B8%9F"
+  },
+  "3038": {
+   "file": "avatar/3038.png",
+   "match": "petbase_id",
+   "source_name": "小甲虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%94%B2%E8%99%AB"
+  },
+  "3039": {
+   "file": "avatar/3039.png",
+   "match": "petbase_id",
+   "source_name": "叮叮恶魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%AE%E5%8F%AE%E6%81%B6%E9%AD%94"
+  },
+  "3040": {
+   "file": "avatar/3040.png",
+   "match": "petbase_id",
+   "source_name": "丢丢（草地附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%A2%E4%B8%A2%EF%BC%88%E8%8D%89%E5%9C%B0%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3041": {
+   "file": "avatar/3041.png",
+   "match": "petbase_id",
+   "source_name": "卡卡虫（草地附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E5%8D%A1%E8%99%AB%EF%BC%88%E8%8D%89%E5%9C%B0%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3043": {
+   "file": "avatar/3043.png",
+   "match": "petbase_id",
+   "source_name": "伊贝儿",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8A%E8%B4%9D%E5%84%BF"
+  },
+  "3044": {
+   "file": "avatar/3044.png",
+   "match": "petbase_id",
+   "source_name": "伊贝粉粉",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8A%E8%B4%9D%E7%B2%89%E7%B2%89"
+  },
+  "3045": {
+   "file": "avatar/3045.png",
+   "match": "petbase_id",
+   "source_name": "锥尾羊",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%94%A5%E5%B0%BE%E7%BE%8A"
+  },
+  "3046": {
+   "file": "avatar/3046.png",
+   "match": "petbase_id",
+   "source_name": "铃兰羊",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%93%83%E5%85%B0%E7%BE%8A"
+  },
+  "3047": {
+   "file": "avatar/3047.png",
+   "match": "petbase_id",
+   "source_name": "花影羚羊",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%B1%E5%BD%B1%E7%BE%9A%E7%BE%8A"
+  },
+  "3050": {
+   "file": "avatar/3050.png",
+   "match": "petbase_id",
+   "source_name": "记忆石",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%AE%B0%E5%BF%86%E7%9F%B3"
+  },
+  "3055": {
+   "file": "avatar/3055.png",
+   "match": "petbase_id",
+   "source_name": "板板壳（蜕皮时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%BF%E6%9D%BF%E5%A3%B3%EF%BC%88%E8%9C%95%E7%9A%AE%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3056": {
+   "file": "avatar/3056.png",
+   "match": "petbase_id",
+   "source_name": "咔咔壳（蜕皮时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%94%E5%92%94%E5%A3%B3%EF%BC%88%E8%9C%95%E7%9A%AE%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3057": {
+   "file": "avatar/3057.png",
+   "match": "petbase_id",
+   "source_name": "水泡壳（蜕皮时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%B4%E6%B3%A1%E5%A3%B3%EF%BC%88%E8%9C%95%E7%9A%AE%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3058": {
+   "file": "avatar/3058.png",
+   "match": "petbase_id",
+   "source_name": "一窝蜂",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%80%E7%AA%9D%E8%9C%82"
+  },
+  "3059": {
+   "file": "avatar/3059.png",
+   "match": "petbase_id",
+   "source_name": "黄蜂后",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%BB%84%E8%9C%82%E5%90%8E"
+  },
+  "3060": {
+   "file": "avatar/3060.png",
+   "match": "petbase_id",
+   "source_name": "小灵面",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%81%B5%E9%9D%A2"
+  },
+  "3061": {
+   "file": "avatar/3061.png",
+   "match": "petbase_id",
+   "source_name": "暗影灵面（睁眼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%97%E5%BD%B1%E7%81%B5%E9%9D%A2%EF%BC%88%E7%9D%81%E7%9C%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3062": {
+   "file": "avatar/3062.png",
+   "match": "petbase_id",
+   "source_name": "小独角兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%8B%AC%E8%A7%92%E5%85%BD"
+  },
+  "3063": {
+   "file": "avatar/3063.png",
+   "match": "petbase_id",
+   "source_name": "白金独角兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%99%BD%E9%87%91%E7%8B%AC%E8%A7%92%E5%85%BD"
+  },
+  "3064": {
+   "file": "avatar/3064.png",
+   "match": "petbase_id",
+   "source_name": "幽影树",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BD%E5%BD%B1%E6%A0%91"
+  },
+  "3065": {
+   "file": "avatar/3065.png",
+   "match": "petbase_id",
+   "source_name": "忽幽狸",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BF%BD%E5%B9%BD%E7%8B%B8"
+  },
+  "3066": {
+   "file": "avatar/3066.png",
+   "match": "petbase_id",
+   "source_name": "影狸",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BD%B1%E7%8B%B8"
+  },
+  "3067": {
+   "file": "avatar/3067.png",
+   "match": "petbase_id",
+   "source_name": "卷毛鸭",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%B7%E6%AF%9B%E9%B8%AD"
+  },
+  "3069": {
+   "file": "avatar/3069.png",
+   "match": "petbase_id",
+   "source_name": "锤头鹳",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%94%A4%E5%A4%B4%E9%B9%B3"
+  },
+  "3070": {
+   "file": "avatar/3070.png",
+   "match": "petbase_id",
+   "source_name": "护主犬",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%8A%A4%E4%B8%BB%E7%8A%AC"
+  },
+  "3071": {
+   "file": "avatar/3071.png",
+   "match": "petbase_id",
+   "source_name": "音速犬",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9F%B3%E9%80%9F%E7%8A%AC"
+  },
+  "3072": {
+   "file": "avatar/3072.png",
+   "match": "petbase_id",
+   "source_name": "格兰种子",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A0%BC%E5%85%B0%E7%A7%8D%E5%AD%90"
+  },
+  "3073": {
+   "file": "avatar/3073.png",
+   "match": "petbase_id",
+   "source_name": "格兰花",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A0%BC%E5%85%B0%E8%8A%B1"
+  },
+  "3074": {
+   "file": "avatar/3074.png",
+   "match": "petbase_id",
+   "source_name": "格兰球",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A0%BC%E5%85%B0%E7%90%83"
+  },
+  "3075": {
+   "file": "avatar/3075.png",
+   "match": "petbase_id",
+   "source_name": "灵狐",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%B5%E7%8B%90"
+  },
+  "3076": {
+   "file": "avatar/3076.png",
+   "match": "petbase_id",
+   "source_name": "九尾狐",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%9D%E5%B0%BE%E7%8B%90"
+  },
+  "3077": {
+   "file": "avatar/3077.png",
+   "match": "petbase_id",
+   "source_name": "尖嘴狐仙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%96%E5%98%B4%E7%8B%90%E4%BB%99"
+  },
+  "3078": {
+   "file": "avatar/3078.png",
+   "match": "petbase_id",
+   "source_name": "烈钻鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%88%E9%92%BB%E9%B8%9F"
+  },
+  "3079": {
+   "file": "avatar/3079.png",
+   "match": "petbase_id",
+   "source_name": "长尾火鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%95%BF%E5%B0%BE%E7%81%AB%E9%B8%9F"
+  },
+  "3080": {
+   "file": "avatar/3080.png",
+   "match": "petbase_id",
+   "source_name": "火羽",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E7%BE%BD"
+  },
+  "3081": {
+   "file": "avatar/3081.png",
+   "match": "petbase_id",
+   "source_name": "治愈兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B2%BB%E6%84%88%E5%85%94"
+  },
+  "3082": {
+   "file": "avatar/3082.png",
+   "match": "petbase_id",
+   "source_name": "红丝绒",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BA%A2%E4%B8%9D%E7%BB%92"
+  },
+  "3083": {
+   "file": "avatar/3083.png",
+   "match": "petbase_id",
+   "source_name": "可爱猿",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%AF%E7%88%B1%E7%8C%BF"
+  },
+  "3084": {
+   "file": "avatar/3084.png",
+   "match": "petbase_id",
+   "source_name": "炽热猿",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%82%BD%E7%83%AD%E7%8C%BF"
+  },
+  "3085": {
+   "file": "avatar/3085.png",
+   "match": "petbase_id",
+   "source_name": "火焰猿",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E7%84%B0%E7%8C%BF"
+  },
+  "3086": {
+   "file": "avatar/3086.png",
+   "match": "petbase_id",
+   "source_name": "可立鸡",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%AF%E7%AB%8B%E9%B8%A1"
+  },
+  "3087": {
+   "file": "avatar/3087.png",
+   "match": "petbase_id",
+   "source_name": "晕晕鸡",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%95%E6%99%95%E9%B8%A1"
+  },
+  "3088": {
+   "file": "avatar/3088.png",
+   "match": "petbase_id",
+   "source_name": "绅士鸡",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%85%E5%A3%AB%E9%B8%A1"
+  },
+  "3089": {
+   "file": "avatar/3089.png",
+   "match": "petbase_id",
+   "source_name": "武者鸡",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%AD%A6%E8%80%85%E9%B8%A1"
+  },
+  "3090": {
+   "file": "avatar/3090.png",
+   "match": "petbase_id",
+   "source_name": "火尾瓦特",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E5%B0%BE%E7%93%A6%E7%89%B9"
+  },
+  "3091": {
+   "file": "avatar/3091.png",
+   "match": "petbase_id",
+   "source_name": "火尾战士",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E5%B0%BE%E6%88%98%E5%A3%AB"
+  },
+  "3092": {
+   "file": "avatar/3092.png",
+   "match": "petbase_id",
+   "source_name": "烈火守护",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%88%E7%81%AB%E5%AE%88%E6%8A%A4"
+  },
+  "3093": {
+   "file": "avatar/3093.png",
+   "match": "petbase_id",
+   "source_name": "呆小路",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%91%86%E5%B0%8F%E8%B7%AF"
+  },
+  "3094": {
+   "file": "avatar/3094.png",
+   "match": "petbase_id",
+   "source_name": "舞动路路",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%88%9E%E5%8A%A8%E8%B7%AF%E8%B7%AF"
+  },
+  "3095": {
+   "file": "avatar/3095.png",
+   "match": "petbase_id",
+   "source_name": "白发路路",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%99%BD%E5%8F%91%E8%B7%AF%E8%B7%AF"
+  },
+  "3098": {
+   "file": "avatar/3098.png",
+   "match": "petbase_id",
+   "source_name": "绿耳松鼠",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%BF%E8%80%B3%E6%9D%BE%E9%BC%A0"
+  },
+  "3099": {
+   "file": "avatar/3099.png",
+   "match": "petbase_id",
+   "source_name": "抱枕松鼠",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%8A%B1%E6%9E%95%E6%9D%BE%E9%BC%A0"
+  },
+  "3100": {
+   "file": "avatar/3100.png",
+   "match": "petbase_id",
+   "source_name": "蹦床松鼠",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E5%BA%8A%E6%9D%BE%E9%BC%A0"
+  },
+  "3101": {
+   "file": "avatar/3101.png",
+   "match": "petbase_id",
+   "source_name": "动力猿",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8A%A8%E5%8A%9B%E7%8C%BF"
+  },
+  "3102": {
+   "file": "avatar/3102.png",
+   "match": "petbase_id",
+   "source_name": "瞌睡王",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9E%8C%E7%9D%A1%E7%8E%8B"
+  },
+  "3103": {
+   "file": "avatar/3103.png",
+   "match": "petbase_id",
+   "source_name": "布是石",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E6%98%AF%E7%9F%B3"
+  },
+  "3104": {
+   "file": "avatar/3104.png",
+   "match": "petbase_id",
+   "source_name": "布是岩",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E6%98%AF%E5%B2%A9"
+  },
+  "3105": {
+   "file": "avatar/3105.png",
+   "match": "petbase_id",
+   "source_name": "布克棱岩",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E5%85%8B%E6%A3%B1%E5%B2%A9"
+  },
+  "3106": {
+   "file": "avatar/3106.png",
+   "match": "petbase_id",
+   "source_name": "石肤蜥（球球尾巴的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E8%82%A4%E8%9C%A5%EF%BC%88%E7%90%83%E7%90%83%E5%B0%BE%E5%B7%B4%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3107": {
+   "file": "avatar/3107.png",
+   "match": "petbase_id",
+   "source_name": "石刺蜥（球球尾巴的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E5%88%BA%E8%9C%A5%EF%BC%88%E7%90%83%E7%90%83%E5%B0%BE%E5%B7%B4%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3108": {
+   "file": "avatar/3108.png",
+   "match": "petbase_id",
+   "source_name": "石冠王蜥（球球尾巴的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E5%86%A0%E7%8E%8B%E8%9C%A5%EF%BC%88%E7%90%83%E7%90%83%E5%B0%BE%E5%B7%B4%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3109": {
+   "file": "avatar/3109.png",
+   "match": "petbase_id",
+   "source_name": "仪使者",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BB%AA%E4%BD%BF%E8%80%85"
+  },
+  "3110": {
+   "file": "avatar/3110.png",
+   "match": "petbase_id",
+   "source_name": "仪式之星",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BB%AA%E5%BC%8F%E4%B9%8B%E6%98%9F"
+  },
+  "3111": {
+   "file": "avatar/3111.png",
+   "match": "petbase_id",
+   "source_name": "仪式巨像",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BB%AA%E5%BC%8F%E5%B7%A8%E5%83%8F"
+  },
+  "3112": {
+   "file": "avatar/3112.png",
+   "match": "petbase_id",
+   "source_name": "甜田螺",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%9C%E7%94%B0%E8%9E%BA"
+  },
+  "3113": {
+   "file": "avatar/3113.png",
+   "match": "petbase_id",
+   "source_name": "壳乙螺",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A3%B3%E4%B9%99%E8%9E%BA"
+  },
+  "3114": {
+   "file": "avatar/3114.png",
+   "match": "petbase_id",
+   "source_name": "卡洛儿",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E6%B4%9B%E5%84%BF"
+  },
+  "3115": {
+   "file": "avatar/3115.png",
+   "match": "petbase_id",
+   "source_name": "风铃鲨",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%8E%E9%93%83%E9%B2%A8"
+  },
+  "3116": {
+   "file": "avatar/3116.png",
+   "match": "petbase_id",
+   "source_name": "蓝蝶鲨",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%93%9D%E8%9D%B6%E9%B2%A8"
+  },
+  "3117": {
+   "file": "avatar/3117.png",
+   "match": "petbase_id",
+   "source_name": "彩蝶鲨",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BD%A9%E8%9D%B6%E9%B2%A8"
+  },
+  "3118": {
+   "file": "avatar/3118.png",
+   "match": "petbase_id",
+   "source_name": "果冻",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9E%9C%E5%86%BB"
+  },
+  "3119": {
+   "file": "avatar/3119.png",
+   "match": "petbase_id",
+   "source_name": "翡翠水母",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BF%A1%E7%BF%A0%E6%B0%B4%E6%AF%8D"
+  },
+  "3120": {
+   "file": "avatar/3120.png",
+   "match": "petbase_id",
+   "source_name": "琉璃水母",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%90%89%E7%92%83%E6%B0%B4%E6%AF%8D"
+  },
+  "3121": {
+   "file": "avatar/3121.png",
+   "match": "petbase_id",
+   "source_name": "大耳帽兜",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%A7%E8%80%B3%E5%B8%BD%E5%85%9C"
+  },
+  "3122": {
+   "file": "avatar/3122.png",
+   "match": "petbase_id",
+   "source_name": "帽兜娃娃",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%BD%E5%85%9C%E5%A8%83%E5%A8%83"
+  },
+  "3123": {
+   "file": "avatar/3123.png",
+   "match": "petbase_id",
+   "source_name": "雪影娃娃",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E5%BD%B1%E5%A8%83%E5%A8%83"
+  },
+  "3124": {
+   "file": "avatar/3124.png",
+   "match": "petbase_id",
+   "source_name": "脆筒甜甜",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%84%86%E7%AD%92%E7%94%9C%E7%94%9C"
+  },
+  "3125": {
+   "file": "avatar/3125.png",
+   "match": "petbase_id",
+   "source_name": "香草甜甜（樱桃饰品）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A6%99%E8%8D%89%E7%94%9C%E7%94%9C%EF%BC%88%E6%A8%B1%E6%A1%83%E9%A5%B0%E5%93%81%EF%BC%89"
+  },
+  "3126": {
+   "file": "avatar/3126.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（樱桃巧克力口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%A8%B1%E6%A1%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3127": {
+   "file": "avatar/3127.png",
+   "match": "petbase_id",
+   "source_name": "小狮鹫（崖间地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%8B%AE%E9%B9%AB%EF%BC%88%E5%B4%96%E9%97%B4%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3128": {
+   "file": "avatar/3128.png",
+   "match": "petbase_id",
+   "source_name": "神圣狮鹫（崖间地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A5%9E%E5%9C%A3%E7%8B%AE%E9%B9%AB%EF%BC%88%E5%B4%96%E9%97%B4%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3129": {
+   "file": "avatar/3129.png",
+   "match": "petbase_id",
+   "source_name": "皇家狮鹫（崖间地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9A%87%E5%AE%B6%E7%8B%AE%E9%B9%AB%EF%BC%88%E5%B4%96%E9%97%B4%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3130": {
+   "file": "avatar/3130.png",
+   "match": "petbase_id",
+   "source_name": "圆眼蜘蛛",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%86%E7%9C%BC%E8%9C%98%E8%9B%9B"
+  },
+  "3131": {
+   "file": "avatar/3131.png",
+   "match": "petbase_id",
+   "source_name": "尖角蜘蛛",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%96%E8%A7%92%E8%9C%98%E8%9B%9B"
+  },
+  "3132": {
+   "file": "avatar/3132.png",
+   "match": "petbase_id",
+   "source_name": "芋香巨角蛛",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%8B%E9%A6%99%E5%B7%A8%E8%A7%92%E8%9B%9B"
+  },
+  "3136": {
+   "file": "avatar/3136.png",
+   "match": "petbase_id",
+   "source_name": "毛毛",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%AF%9B%E6%AF%9B"
+  },
+  "3137": {
+   "file": "avatar/3137.png",
+   "match": "petbase_id",
+   "source_name": "爬爬",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%88%AC%E7%88%AC"
+  },
+  "3138": {
+   "file": "avatar/3138.png",
+   "match": "petbase_id",
+   "source_name": "化蝶（平常的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8C%96%E8%9D%B6%EF%BC%88%E5%B9%B3%E5%B8%B8%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3139": {
+   "file": "avatar/3139.png",
+   "match": "petbase_id",
+   "source_name": "小草虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E8%8D%89%E8%99%AB"
+  },
+  "3140": {
+   "file": "avatar/3140.png",
+   "match": "petbase_id",
+   "source_name": "草衣虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8D%89%E8%A1%A3%E8%99%AB"
+  },
+  "3141": {
+   "file": "avatar/3141.png",
+   "match": "petbase_id",
+   "source_name": "花衣蝶",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%B1%E8%A1%A3%E8%9D%B6"
+  },
+  "3142": {
+   "file": "avatar/3142.png",
+   "match": "petbase_id",
+   "source_name": "小夜",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E5%A4%9C"
+  },
+  "3143": {
+   "file": "avatar/3143.png",
+   "match": "petbase_id",
+   "source_name": "紫夜",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%B4%AB%E5%A4%9C"
+  },
+  "3144": {
+   "file": "avatar/3144.png",
+   "match": "petbase_id",
+   "source_name": "朔夜伊芙",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%94%E5%A4%9C%E4%BC%8A%E8%8A%99"
+  },
+  "3145": {
+   "file": "avatar/3145.png",
+   "match": "petbase_id",
+   "source_name": "小灵菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%81%B5%E8%8F%87"
+  },
+  "3146": {
+   "file": "avatar/3146.png",
+   "match": "petbase_id",
+   "source_name": "幻灵菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BB%E7%81%B5%E8%8F%87"
+  },
+  "3147": {
+   "file": "avatar/3147.png",
+   "match": "petbase_id",
+   "source_name": "幻影灵菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BB%E5%BD%B1%E7%81%B5%E8%8F%87"
+  },
+  "3148": {
+   "file": "avatar/3148.png",
+   "match": "petbase_id",
+   "source_name": "空空颅",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A9%BA%E7%A9%BA%E9%A2%85"
+  },
+  "3149": {
+   "file": "avatar/3149.png",
+   "match": "petbase_id",
+   "source_name": "夜宿颅",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9C%E5%AE%BF%E9%A2%85"
+  },
+  "3150": {
+   "file": "avatar/3150.png",
+   "match": "petbase_id",
+   "source_name": "夜枭",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9C%E6%9E%AD"
+  },
+  "3151": {
+   "file": "avatar/3151.png",
+   "match": "petbase_id",
+   "source_name": "多多",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9A%E5%A4%9A"
+  },
+  "3152": {
+   "file": "avatar/3152.png",
+   "match": "petbase_id",
+   "source_name": "多啦多",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9A%E5%95%A6%E5%A4%9A"
+  },
+  "3153": {
+   "file": "avatar/3153.png",
+   "match": "petbase_id",
+   "source_name": "古啦多",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%A4%E5%95%A6%E5%A4%9A"
+  },
+  "3154": {
+   "file": "avatar/3154.png",
+   "match": "petbase_id",
+   "source_name": "裘洛",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%A3%98%E6%B4%9B"
+  },
+  "3155": {
+   "file": "avatar/3155.png",
+   "match": "petbase_id",
+   "source_name": "裘力",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%A3%98%E5%8A%9B"
+  },
+  "3156": {
+   "file": "avatar/3156.png",
+   "match": "petbase_id",
+   "source_name": "裘卡",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%A3%98%E5%8D%A1"
+  },
+  "3157": {
+   "file": "avatar/3157.png",
+   "match": "petbase_id",
+   "source_name": "花魁蜂后",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%B1%E9%AD%81%E8%9C%82%E5%90%8E"
+  },
+  "3161": {
+   "file": "avatar/3161.png",
+   "match": "petbase_id",
+   "source_name": "春团",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%A5%E5%9B%A2"
+  },
+  "3162": {
+   "file": "avatar/3162.png",
+   "match": "petbase_id",
+   "source_name": "春兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%A5%E5%85%94"
+  },
+  "3165": {
+   "file": "avatar/3165.png",
+   "match": "petbase_id",
+   "source_name": "伏地兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8F%E5%9C%B0%E5%85%BD"
+  },
+  "3166": {
+   "file": "avatar/3166.png",
+   "match": "petbase_id",
+   "source_name": "贪食鼹",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B4%AA%E9%A3%9F%E9%BC%B9"
+  },
+  "3167": {
+   "file": "avatar/3167.png",
+   "match": "petbase_id",
+   "source_name": "巨噬针鼹",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B7%A8%E5%99%AC%E9%92%88%E9%BC%B9"
+  },
+  "3170": {
+   "file": "avatar/3170.png",
+   "match": "petbase_id",
+   "source_name": "石石",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E7%9F%B3"
+  },
+  "3171": {
+   "file": "avatar/3171.png",
+   "match": "petbase_id",
+   "source_name": "巨灵石",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B7%A8%E7%81%B5%E7%9F%B3"
+  },
+  "3172": {
+   "file": "avatar/3172.png",
+   "match": "petbase_id",
+   "source_name": "雪豆丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E8%B1%86%E4%B8%81"
+  },
+  "3173": {
+   "file": "avatar/3173.png",
+   "match": "petbase_id",
+   "source_name": "雪蛮人",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E8%9B%AE%E4%BA%BA"
+  },
+  "3174": {
+   "file": "avatar/3174.png",
+   "match": "petbase_id",
+   "source_name": "雪巨人",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E5%B7%A8%E4%BA%BA"
+  },
+  "3175": {
+   "file": "avatar/3175.png",
+   "match": "petbase_id",
+   "source_name": "咔咔羽毛",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%94%E5%92%94%E7%BE%BD%E6%AF%9B"
+  },
+  "3176": {
+   "file": "avatar/3176.png",
+   "match": "petbase_id",
+   "source_name": "咔咔雀",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%94%E5%92%94%E9%9B%80"
+  },
+  "3177": {
+   "file": "avatar/3177.png",
+   "match": "petbase_id",
+   "source_name": "咔咔鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%94%E5%92%94%E9%B8%9F"
+  },
+  "3178": {
+   "file": "avatar/3178.png",
+   "match": "petbase_id",
+   "source_name": "矮脚爬爬",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%AE%E8%84%9A%E7%88%AC%E7%88%AC"
+  },
+  "3179": {
+   "file": "avatar/3179.png",
+   "match": "petbase_id",
+   "source_name": "恶魔红钻",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%81%B6%E9%AD%94%E7%BA%A2%E9%92%BB"
+  },
+  "3183": {
+   "file": "avatar/3183.png",
+   "match": "petbase_id",
+   "source_name": "瑰眼仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%91%B0%E7%9C%BC%E4%BB%94"
+  },
+  "3184": {
+   "file": "avatar/3184.png",
+   "match": "petbase_id",
+   "source_name": "耳翎瑰魅",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%80%B3%E7%BF%8E%E7%91%B0%E9%AD%85"
+  },
+  "3185": {
+   "file": "avatar/3185.png",
+   "match": "petbase_id",
+   "source_name": "邪眼巨魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%82%AA%E7%9C%BC%E5%B7%A8%E9%AD%94"
+  },
+  "3188": {
+   "file": "avatar/3188.png",
+   "match": "petbase_id",
+   "source_name": "拉特",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%8B%89%E7%89%B9"
+  },
+  "3189": {
+   "file": "avatar/3189.png",
+   "match": "petbase_id",
+   "source_name": "酷拉",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%85%B7%E6%8B%89"
+  },
+  "3190": {
+   "file": "avatar/3190.png",
+   "match": "petbase_id",
+   "source_name": "电咩咩",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%B5%E5%92%A9%E5%92%A9"
+  },
+  "3191": {
+   "file": "avatar/3191.png",
+   "match": "petbase_id",
+   "source_name": "粉咩咩",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%B2%89%E5%92%A9%E5%92%A9"
+  },
+  "3192": {
+   "file": "avatar/3192.png",
+   "match": "petbase_id",
+   "source_name": "电球咩咩",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%B5%E7%90%83%E5%92%A9%E5%92%A9"
+  },
+  "3193": {
+   "file": "avatar/3193.png",
+   "match": "petbase_id",
+   "source_name": "小星光（星光能量的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E6%98%9F%E5%85%89%EF%BC%88%E6%98%9F%E5%85%89%E8%83%BD%E9%87%8F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3194": {
+   "file": "avatar/3194.png",
+   "match": "petbase_id",
+   "source_name": "星光狮（星光能量的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%9F%E5%85%89%E7%8B%AE%EF%BC%88%E6%98%9F%E5%85%89%E8%83%BD%E9%87%8F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3195": {
+   "file": "avatar/3195.png",
+   "match": "petbase_id",
+   "source_name": "闪电环",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%97%AA%E7%94%B5%E7%8E%AF"
+  },
+  "3196": {
+   "file": "avatar/3196.png",
+   "match": "petbase_id",
+   "source_name": "刺电环",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%BA%E7%94%B5%E7%8E%AF"
+  },
+  "3197": {
+   "file": "avatar/3197.png",
+   "match": "petbase_id",
+   "source_name": "荆棘电环",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8D%86%E6%A3%98%E7%94%B5%E7%8E%AF"
+  },
+  "3198": {
+   "file": "avatar/3198.png",
+   "match": "petbase_id",
+   "source_name": "粉粉星",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%B2%89%E7%B2%89%E6%98%9F"
+  },
+  "3199": {
+   "file": "avatar/3199.png",
+   "match": "petbase_id",
+   "source_name": "小皮球",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%9A%AE%E7%90%83"
+  },
+  "3200": {
+   "file": "avatar/3200.png",
+   "match": "petbase_id",
+   "source_name": "机械方方",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%BA%E6%A2%B0%E6%96%B9%E6%96%B9"
+  },
+  "3201": {
+   "file": "avatar/3201.png",
+   "match": "petbase_id",
+   "source_name": "多彩方方",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9A%E5%BD%A9%E6%96%B9%E6%96%B9"
+  },
+  "3202": {
+   "file": "avatar/3202.png",
+   "match": "petbase_id",
+   "source_name": "立方人",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%AB%8B%E6%96%B9%E4%BA%BA"
+  },
+  "3203": {
+   "file": "avatar/3203.png",
+   "match": "petbase_id",
+   "source_name": "贝瑟",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B4%9D%E7%91%9F"
+  },
+  "3204": {
+   "file": "avatar/3204.png",
+   "match": "petbase_id",
+   "source_name": "贝加尔",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B4%9D%E5%8A%A0%E5%B0%94"
+  },
+  "3205": {
+   "file": "avatar/3205.png",
+   "match": "petbase_id",
+   "source_name": "贝古斯",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B4%9D%E5%8F%A4%E6%96%AF"
+  },
+  "3206": {
+   "file": "avatar/3206.png",
+   "match": "petbase_id",
+   "source_name": "多西",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9A%E8%A5%BF"
+  },
+  "3207": {
+   "file": "avatar/3207.png",
+   "match": "petbase_id",
+   "source_name": "库多西",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BA%93%E5%A4%9A%E8%A5%BF"
+  },
+  "3208": {
+   "file": "avatar/3208.png",
+   "match": "petbase_id",
+   "source_name": "波多西",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B3%A2%E5%A4%9A%E8%A5%BF"
+  },
+  "3209": {
+   "file": "avatar/3209.png",
+   "match": "petbase_id",
+   "source_name": "小翼龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%BF%BC%E9%BE%99"
+  },
+  "3210": {
+   "file": "avatar/3210.png",
+   "match": "petbase_id",
+   "source_name": "翼龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BF%BC%E9%BE%99"
+  },
+  "3211": {
+   "file": "avatar/3211.png",
+   "match": "petbase_id",
+   "source_name": "伊雷龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8A%E9%9B%B7%E9%BE%99"
+  },
+  "3215": {
+   "file": "avatar/3215.png",
+   "match": "petbase_id",
+   "source_name": "海豹战士",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E8%B1%B9%E6%88%98%E5%A3%AB"
+  },
+  "3216": {
+   "file": "avatar/3216.png",
+   "match": "petbase_id",
+   "source_name": "海豹船长",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E8%B1%B9%E8%88%B9%E9%95%BF"
+  },
+  "3225": {
+   "file": "avatar/3225.png",
+   "match": "petbase_id",
+   "source_name": "古钟蛇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%A4%E9%92%9F%E8%9B%87"
+  },
+  "3226": {
+   "file": "avatar/3226.png",
+   "match": "petbase_id",
+   "source_name": "寒音蛇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AF%92%E9%9F%B3%E8%9B%87"
+  },
+  "3227": {
+   "file": "avatar/3227.png",
+   "match": "petbase_id",
+   "source_name": "菊花梨",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8F%8A%E8%8A%B1%E6%A2%A8"
+  },
+  "3228": {
+   "file": "avatar/3228.png",
+   "match": "petbase_id",
+   "source_name": "友爱天天",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%8B%E7%88%B1%E5%A4%A9%E5%A4%A9"
+  },
+  "3229": {
+   "file": "avatar/3229.png",
+   "match": "petbase_id",
+   "source_name": "友爱星飞",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%8B%E7%88%B1%E6%98%9F%E9%A3%9E"
+  },
+  "3234": {
+   "file": "avatar/3234.png",
+   "match": "petbase_id",
+   "source_name": "牵线木偶",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%89%B5%E7%BA%BF%E6%9C%A8%E5%81%B6"
+  },
+  "3235": {
+   "file": "avatar/3235.png",
+   "match": "petbase_id",
+   "source_name": "帅帅魔偶",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%85%E5%B8%85%E9%AD%94%E5%81%B6"
+  },
+  "3236": {
+   "file": "avatar/3236.png",
+   "match": "petbase_id",
+   "source_name": "星星眼",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%9F%E6%98%9F%E7%9C%BC"
+  },
+  "3238": {
+   "file": "avatar/3238.png",
+   "match": "petbase_id",
+   "source_name": "怒目怂猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%80%92%E7%9B%AE%E6%80%82%E7%8C%AB"
+  },
+  "3239": {
+   "file": "avatar/3239.png",
+   "match": "petbase_id",
+   "source_name": "哭哭菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%93%AD%E5%93%AD%E8%8F%87"
+  },
+  "3240": {
+   "file": "avatar/3240.png",
+   "match": "petbase_id",
+   "source_name": "怖须菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%80%96%E9%A1%BB%E8%8F%87"
+  },
+  "3241": {
+   "file": "avatar/3241.png",
+   "match": "petbase_id",
+   "source_name": "怖哭菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%80%96%E5%93%AD%E8%8F%87"
+  },
+  "3244": {
+   "file": "avatar/3244.png",
+   "match": "petbase_id",
+   "source_name": "绒绒",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%92%E7%BB%92"
+  },
+  "3245": {
+   "file": "avatar/3245.png",
+   "match": "petbase_id",
+   "source_name": "小绒茧",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%BB%92%E8%8C%A7"
+  },
+  "3246": {
+   "file": "avatar/3246.png",
+   "match": "petbase_id",
+   "source_name": "绒仙子",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%92%E4%BB%99%E5%AD%90"
+  },
+  "3250": {
+   "file": "avatar/3250.png",
+   "match": "petbase_id",
+   "source_name": "小鹬",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E9%B9%AC"
+  },
+  "3251": {
+   "file": "avatar/3251.png",
+   "match": "petbase_id",
+   "source_name": "鄙目鹬",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%84%99%E7%9B%AE%E9%B9%AC"
+  },
+  "3252": {
+   "file": "avatar/3252.png",
+   "match": "petbase_id",
+   "source_name": "高脚鹬",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AB%98%E8%84%9A%E9%B9%AC"
+  },
+  "3255": {
+   "file": "avatar/3255.png",
+   "match": "petbase_id",
+   "source_name": "奔波鼠",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%94%E6%B3%A2%E9%BC%A0"
+  },
+  "3256": {
+   "file": "avatar/3256.png",
+   "match": "petbase_id",
+   "source_name": "流浪鼠",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%81%E6%B5%AA%E9%BC%A0"
+  },
+  "3257": {
+   "file": "avatar/3257.png",
+   "match": "petbase_id",
+   "source_name": "布鲁斯",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E9%B2%81%E6%96%AF"
+  },
+  "3258": {
+   "file": "avatar/3258.png",
+   "match": "petbase_id",
+   "source_name": "雪顶布鲁斯",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E9%A1%B6%E5%B8%83%E9%B2%81%E6%96%AF"
+  },
+  "3259": {
+   "file": "avatar/3259.png",
+   "match": "petbase_id",
+   "source_name": "冰钻布鲁斯",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%B0%E9%92%BB%E5%B8%83%E9%B2%81%E6%96%AF"
+  },
+  "3262": {
+   "file": "avatar/3262.png",
+   "match": "petbase_id",
+   "source_name": "呼呼猪",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%91%BC%E5%91%BC%E7%8C%AA"
+  },
+  "3263": {
+   "file": "avatar/3263.png",
+   "match": "petbase_id",
+   "source_name": "獠牙猪",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8D%A0%E7%89%99%E7%8C%AA"
+  },
+  "3264": {
+   "file": "avatar/3264.png",
+   "match": "petbase_id",
+   "source_name": "卡波",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E6%B3%A2"
+  },
+  "3265": {
+   "file": "avatar/3265.png",
+   "match": "petbase_id",
+   "source_name": "卡拉波斯",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E6%8B%89%E6%B3%A2%E6%96%AF"
+  },
+  "3266": {
+   "file": "avatar/3266.png",
+   "match": "petbase_id",
+   "source_name": "胆小鳗鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%83%86%E5%B0%8F%E9%B3%97%E9%B1%BC"
+  },
+  "3267": {
+   "file": "avatar/3267.png",
+   "match": "petbase_id",
+   "source_name": "闪电鳗鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%97%AA%E7%94%B5%E9%B3%97%E9%B1%BC"
+  },
+  "3268": {
+   "file": "avatar/3268.png",
+   "match": "petbase_id",
+   "source_name": "大头骨龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%A7%E5%A4%B4%E9%AA%A8%E9%BE%99"
+  },
+  "3269": {
+   "file": "avatar/3269.png",
+   "match": "petbase_id",
+   "source_name": "寂灭骨龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AF%82%E7%81%AD%E9%AA%A8%E9%BE%99"
+  },
+  "3276": {
+   "file": "avatar/3276.png",
+   "match": "petbase_id",
+   "source_name": "绿翼鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%BF%E7%BF%BC%E9%B8%9F"
+  },
+  "3277": {
+   "file": "avatar/3277.png",
+   "match": "petbase_id",
+   "source_name": "魔翼鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AD%94%E7%BF%BC%E9%B8%9F"
+  },
+  "3278": {
+   "file": "avatar/3278.png",
+   "match": "petbase_id",
+   "source_name": "魔眷鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AD%94%E7%9C%B7%E9%B8%9F"
+  },
+  "3279": {
+   "file": "avatar/3279.png",
+   "match": "petbase_id",
+   "source_name": "雪绒鸟（春天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%BB%92%E9%B8%9F%EF%BC%88%E6%98%A5%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3280": {
+   "file": "avatar/3280.png",
+   "match": "petbase_id",
+   "source_name": "雪绒鸟（夏天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%BB%92%E9%B8%9F%EF%BC%88%E5%A4%8F%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3281": {
+   "file": "avatar/3281.png",
+   "match": "petbase_id",
+   "source_name": "雪绒鸟（秋天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%BB%92%E9%B8%9F%EF%BC%88%E7%A7%8B%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3282": {
+   "file": "avatar/3282.png",
+   "match": "petbase_id",
+   "source_name": "冬羽雀（春天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%AC%E7%BE%BD%E9%9B%80%EF%BC%88%E6%98%A5%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3283": {
+   "file": "avatar/3283.png",
+   "match": "petbase_id",
+   "source_name": "冬羽雀（夏天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%AC%E7%BE%BD%E9%9B%80%EF%BC%88%E5%A4%8F%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3284": {
+   "file": "avatar/3284.png",
+   "match": "petbase_id",
+   "source_name": "冬羽雀（秋天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%AC%E7%BE%BD%E9%9B%80%EF%BC%88%E7%A7%8B%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3285": {
+   "file": "avatar/3285.png",
+   "match": "petbase_id",
+   "source_name": "岚鸟（春天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B2%9A%E9%B8%9F%EF%BC%88%E6%98%A5%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3286": {
+   "file": "avatar/3286.png",
+   "match": "petbase_id",
+   "source_name": "岚鸟（夏天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B2%9A%E9%B8%9F%EF%BC%88%E5%A4%8F%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3287": {
+   "file": "avatar/3287.png",
+   "match": "petbase_id",
+   "source_name": "岚鸟（秋天的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B2%9A%E9%B8%9F%EF%BC%88%E7%A7%8B%E5%A4%A9%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3288": {
+   "file": "avatar/3288.png",
+   "match": "petbase_id",
+   "source_name": "丢丢（火山附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%A2%E4%B8%A2%EF%BC%88%E7%81%AB%E5%B1%B1%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3289": {
+   "file": "avatar/3289.png",
+   "match": "petbase_id",
+   "source_name": "丢丢（沙地附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%A2%E4%B8%A2%EF%BC%88%E6%B2%99%E5%9C%B0%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3294": {
+   "file": "avatar/3294.png",
+   "match": "petbase_id",
+   "source_name": "卡瓦重（火山附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E7%93%A6%E9%87%8D%EF%BC%88%E7%81%AB%E5%B1%B1%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3296": {
+   "file": "avatar/3296.png",
+   "match": "petbase_id",
+   "source_name": "卡瓦重（雪山附近的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%A1%E7%93%A6%E9%87%8D%EF%BC%88%E9%9B%AA%E5%B1%B1%E9%99%84%E8%BF%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3297": {
+   "file": "avatar/3297.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦种子（彩玉球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E7%A7%8D%E5%AD%90%EF%BC%88%E5%BD%A9%E7%8E%89%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3298": {
+   "file": "avatar/3298.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦种子（短毛球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E7%A7%8D%E5%AD%90%EF%BC%88%E7%9F%AD%E6%AF%9B%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3300": {
+   "file": "avatar/3300.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦草（彩玉球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8D%89%EF%BC%88%E5%BD%A9%E7%8E%89%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3303": {
+   "file": "avatar/3303.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦花（彩玉球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8A%B1%EF%BC%88%E5%BD%A9%E7%8E%89%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3304": {
+   "file": "avatar/3304.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦花（短毛球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8A%B1%EF%BC%88%E7%9F%AD%E6%AF%9B%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3305": {
+   "file": "avatar/3305.png",
+   "match": "petbase_id",
+   "source_name": "蹦蹦花（象牙球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E8%8A%B1%EF%BC%88%E8%B1%A1%E7%89%99%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "3307": {
+   "file": "avatar/3307.png",
+   "match": "petbase_id",
+   "source_name": "矿晶虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%BF%E6%99%B6%E8%99%AB"
+  },
+  "3308": {
+   "file": "avatar/3308.png",
+   "match": "direct_petbase_id",
+   "source_name": "晶石蜗",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3309": {
+   "file": "avatar/3309.png",
+   "match": "petbase_id",
+   "source_name": "犀角鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8A%80%E8%A7%92%E9%B8%9F"
+  },
+  "3310": {
+   "file": "avatar/3310.png",
+   "match": "petbase_id",
+   "source_name": "光纤兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%85%89%E7%BA%A4%E5%85%BD"
+  },
+  "3311": {
+   "file": "avatar/3311.png",
+   "match": "petbase_id",
+   "source_name": "疾光千兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%96%BE%E5%85%89%E5%8D%83%E5%85%BD"
+  },
+  "3315": {
+   "file": "avatar/3315.png",
+   "match": "petbase_id",
+   "source_name": "小鼠獭",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E9%BC%A0%E7%8D%AD"
+  },
+  "3316": {
+   "file": "avatar/3316.png",
+   "match": "petbase_id",
+   "source_name": "燕尾獭",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%87%95%E5%B0%BE%E7%8D%AD"
+  },
+  "3317": {
+   "file": "avatar/3317.png",
+   "match": "petbase_id",
+   "source_name": "卷胡巨獭",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%B7%E8%83%A1%E5%B7%A8%E7%8D%AD"
+  },
+  "3319": {
+   "file": "avatar/3319.png",
+   "match": "petbase_id",
+   "source_name": "粉星仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%B2%89%E6%98%9F%E4%BB%94"
+  },
+  "3320": {
+   "file": "avatar/3320.png",
+   "match": "petbase_id",
+   "source_name": "粉耳星兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%B2%89%E8%80%B3%E6%98%9F%E5%85%94"
+  },
+  "3321": {
+   "file": "avatar/3321.png",
+   "match": "petbase_id",
+   "source_name": "觅觅蝠",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%A7%85%E8%A7%85%E8%9D%A0"
+  },
+  "3322": {
+   "file": "avatar/3322.png",
+   "match": "petbase_id",
+   "source_name": "翻翻蝠",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BF%BB%E7%BF%BB%E8%9D%A0"
+  },
+  "3323": {
+   "file": "avatar/3323.png",
+   "match": "petbase_id",
+   "source_name": "夜游魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9C%E6%B8%B8%E9%AD%94"
+  },
+  "3330": {
+   "file": "avatar/3330.png",
+   "match": "petbase_id",
+   "source_name": "海盔虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E7%9B%94%E8%99%AB"
+  },
+  "3331": {
+   "file": "avatar/3331.png",
+   "match": "petbase_id",
+   "source_name": "刺盔虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%BA%E7%9B%94%E8%99%AB"
+  },
+  "3332": {
+   "file": "avatar/3332.png",
+   "match": "petbase_id",
+   "source_name": "千棘盔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%83%E6%A3%98%E7%9B%94"
+  },
+  "3333": {
+   "file": "avatar/3333.png",
+   "match": "petbase_id",
+   "source_name": "雪娃娃",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E5%A8%83%E5%A8%83"
+  },
+  "3334": {
+   "file": "avatar/3334.png",
+   "match": "petbase_id",
+   "source_name": "冰封怨灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%86%B0%E5%B0%81%E6%80%A8%E7%81%B5"
+  },
+  "3335": {
+   "file": "avatar/3335.png",
+   "match": "petbase_id",
+   "source_name": "雪灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%81%B5"
+  },
+  "3341": {
+   "file": "avatar/3341.png",
+   "match": "petbase_id",
+   "source_name": "雪灵兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%81%B5%E5%85%BD"
+  },
+  "3342": {
+   "file": "avatar/3342.png",
+   "match": "petbase_id",
+   "source_name": "幻雪兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BB%E9%9B%AA%E5%85%BD"
+  },
+  "3343": {
+   "file": "avatar/3343.png",
+   "match": "petbase_id",
+   "source_name": "饮雪狂兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A5%AE%E9%9B%AA%E7%8B%82%E5%85%BD"
+  },
+  "3344": {
+   "file": "avatar/3344.png",
+   "match": "petbase_id",
+   "source_name": "乖乖鹄",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%96%E4%B9%96%E9%B9%84"
+  },
+  "3345": {
+   "file": "avatar/3345.png",
+   "match": "petbase_id",
+   "source_name": "蓝珠天鹅",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%93%9D%E7%8F%A0%E5%A4%A9%E9%B9%85"
+  },
+  "3346": {
+   "file": "avatar/3346.png",
+   "match": "petbase_id",
+   "source_name": "翠顶夫人",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BF%A0%E9%A1%B6%E5%A4%AB%E4%BA%BA"
+  },
+  "3347": {
+   "file": "avatar/3347.png",
+   "match": "petbase_id",
+   "source_name": "芽眼魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%BD%E7%9C%BC%E9%AD%94"
+  },
+  "3348": {
+   "file": "avatar/3348.png",
+   "match": "petbase_id",
+   "source_name": "叶眼魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%B6%E7%9C%BC%E9%AD%94"
+  },
+  "3349": {
+   "file": "avatar/3349.png",
+   "match": "petbase_id",
+   "source_name": "障眼魔",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9A%9C%E7%9C%BC%E9%AD%94"
+  },
+  "3350": {
+   "file": "avatar/3350.png",
+   "match": "petbase_id",
+   "source_name": "红绒十字",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BA%A2%E7%BB%92%E5%8D%81%E5%AD%97"
+  },
+  "3351": {
+   "file": "avatar/3351.png",
+   "match": "petbase_id",
+   "source_name": "霹雳宝宝",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9C%B9%E9%9B%B3%E5%AE%9D%E5%AE%9D"
+  },
+  "3352": {
+   "file": "avatar/3352.png",
+   "match": "petbase_id",
+   "source_name": "雷鸣小子",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%B7%E9%B8%A3%E5%B0%8F%E5%AD%90"
+  },
+  "3353": {
+   "file": "avatar/3353.png",
+   "match": "petbase_id",
+   "source_name": "雷神之子",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%B7%E7%A5%9E%E4%B9%8B%E5%AD%90"
+  },
+  "3357": {
+   "file": "avatar/3357.png",
+   "match": "petbase_id",
+   "source_name": "电动长颈鹿",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%B5%E5%8A%A8%E9%95%BF%E9%A2%88%E9%B9%BF"
+  },
+  "3358": {
+   "file": "avatar/3358.png",
+   "match": "petbase_id",
+   "source_name": "奔乐鹿",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%94%E4%B9%90%E9%B9%BF"
+  },
+  "3359": {
+   "file": "avatar/3359.png",
+   "match": "petbase_id",
+   "source_name": "爵士鹿",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%88%B5%E5%A3%AB%E9%B9%BF"
+  },
+  "3360": {
+   "file": "avatar/3360.png",
+   "match": "petbase_id",
+   "source_name": "蝴蝶陶陶",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%9D%B4%E8%9D%B6%E9%99%B6%E9%99%B6"
+  },
+  "3361": {
+   "file": "avatar/3361.png",
+   "match": "petbase_id",
+   "source_name": "铆钉毛毛",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%93%86%E9%92%89%E6%AF%9B%E6%AF%9B"
+  },
+  "3362": {
+   "file": "avatar/3362.png",
+   "match": "petbase_id",
+   "source_name": "徘徊爪爪",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BE%98%E5%BE%8A%E7%88%AA%E7%88%AA"
+  },
+  "3367": {
+   "file": "avatar/3367.png",
+   "match": "petbase_id",
+   "source_name": "嘟嘟煲",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%98%9F%E5%98%9F%E7%85%B2"
+  },
+  "3368": {
+   "file": "avatar/3368.png",
+   "match": "petbase_id",
+   "source_name": "嘟嘟锅",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%98%9F%E5%98%9F%E9%94%85"
+  },
+  "3369": {
+   "file": "avatar/3369.png",
+   "match": "petbase_id",
+   "source_name": "幽星光",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BD%E6%98%9F%E5%85%89"
+  },
+  "3370": {
+   "file": "avatar/3370.png",
+   "match": "petbase_id",
+   "source_name": "曜星光",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9B%9C%E6%98%9F%E5%85%89"
+  },
+  "3371": {
+   "file": "avatar/3371.png",
+   "match": "petbase_id",
+   "source_name": "暮星辰",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%AE%E6%98%9F%E8%BE%B0"
+  },
+  "3372": {
+   "file": "avatar/3372.png",
+   "match": "petbase_id",
+   "source_name": "春花兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%A5%E8%8A%B1%E5%85%94"
+  },
+  "3373": {
+   "file": "avatar/3373.png",
+   "match": "petbase_id",
+   "source_name": "逗逗",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%80%97%E9%80%97"
+  },
+  "3374": {
+   "file": "avatar/3374.png",
+   "match": "petbase_id",
+   "source_name": "气球猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%94%E7%90%83%E7%8C%AB"
+  },
+  "3375": {
+   "file": "avatar/3375.png",
+   "match": "petbase_id",
+   "source_name": "梦想三三",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A2%A6%E6%83%B3%E4%B8%89%E4%B8%89"
+  },
+  "3376": {
+   "file": "avatar/3376.png",
+   "match": "petbase_id",
+   "source_name": "旋叶虫（金黄的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%97%8B%E5%8F%B6%E8%99%AB%EF%BC%88%E9%87%91%E9%BB%84%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3377": {
+   "file": "avatar/3377.png",
+   "match": "petbase_id",
+   "source_name": "风滚暮虫（金黄的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%8E%E6%BB%9A%E6%9A%AE%E8%99%AB%EF%BC%88%E9%87%91%E9%BB%84%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3378": {
+   "file": "avatar/3378.png",
+   "match": "petbase_id",
+   "source_name": "菇菇丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8F%87%E8%8F%87%E4%B8%81"
+  },
+  "3379": {
+   "file": "avatar/3379.png",
+   "match": "petbase_id",
+   "source_name": "多菇丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A4%9A%E8%8F%87%E4%B8%81"
+  },
+  "3380": {
+   "file": "avatar/3380.png",
+   "match": "petbase_id",
+   "source_name": "九幽菇",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%9D%E5%B9%BD%E8%8F%87"
+  },
+  "3381": {
+   "file": "avatar/3381.png",
+   "match": "petbase_id",
+   "source_name": "深蓝鲸",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B7%B1%E8%93%9D%E9%B2%B8"
+  },
+  "3382": {
+   "file": "avatar/3382.png",
+   "match": "petbase_id",
+   "source_name": "双灯鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%8C%E7%81%AF%E9%B1%BC"
+  },
+  "3383": {
+   "file": "avatar/3383.png",
+   "match": "petbase_id",
+   "source_name": "利灯鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%A9%E7%81%AF%E9%B1%BC"
+  },
+  "3384": {
+   "file": "avatar/3384.png",
+   "match": "petbase_id",
+   "source_name": "豆丁鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B1%86%E4%B8%81%E9%B1%BC"
+  },
+  "3385": {
+   "file": "avatar/3385.png",
+   "match": "petbase_id",
+   "source_name": "快鳍鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BF%AB%E9%B3%8D%E9%B1%BC"
+  },
+  "3386": {
+   "file": "avatar/3386.png",
+   "match": "petbase_id",
+   "source_name": "龙鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%BE%99%E9%B1%BC"
+  },
+  "3398": {
+   "file": "avatar/3398.png",
+   "match": "petbase_id",
+   "source_name": "星尘虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%9F%E5%B0%98%E8%99%AB"
+  },
+  "3399": {
+   "file": "avatar/3399.png",
+   "match": "petbase_id",
+   "source_name": "落星虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%90%BD%E6%98%9F%E8%99%AB"
+  },
+  "3400": {
+   "file": "avatar/3400.png",
+   "match": "petbase_id",
+   "source_name": "陨星虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%99%A8%E6%98%9F%E8%99%AB"
+  },
+  "3402": {
+   "file": "avatar/3402.png",
+   "match": "petbase_id",
+   "source_name": "碎晶蝎",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A2%8E%E6%99%B6%E8%9D%8E"
+  },
+  "3403": {
+   "file": "avatar/3403.png",
+   "match": "petbase_id",
+   "source_name": "晶尾蝎",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E5%B0%BE%E8%9D%8E"
+  },
+  "3404": {
+   "file": "avatar/3404.png",
+   "match": "petbase_id",
+   "source_name": "蝎子王",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%9D%8E%E5%AD%90%E7%8E%8B"
+  },
+  "3405": {
+   "file": "avatar/3405.png",
+   "match": "petbase_id",
+   "source_name": "幽冥眼（睁眼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BD%E5%86%A5%E7%9C%BC%EF%BC%88%E7%9D%81%E7%9C%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3406": {
+   "file": "avatar/3406.png",
+   "match": "petbase_id",
+   "source_name": "缇塔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BC%87%E5%A1%94"
+  },
+  "3407": {
+   "file": "avatar/3407.png",
+   "match": "petbase_id",
+   "source_name": "声波缇塔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A3%B0%E6%B3%A2%E7%BC%87%E5%A1%94"
+  },
+  "3410": {
+   "file": "avatar/3410.png",
+   "match": "petbase_id",
+   "source_name": "权杖-Ⅱ",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%83%E6%9D%96-%E2%85%A1"
+  },
+  "3411": {
+   "file": "avatar/3411.png",
+   "match": "petbase_id",
+   "source_name": "权杖-V",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%83%E6%9D%96-V"
+  },
+  "3412": {
+   "file": "avatar/3412.png",
+   "match": "petbase_id",
+   "source_name": "伊兰亚龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8A%E5%85%B0%E4%BA%9A%E9%BE%99"
+  },
+  "3419": {
+   "file": "avatar/3419.png",
+   "match": "petbase_id",
+   "source_name": "厉毒小萝",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8E%89%E6%AF%92%E5%B0%8F%E8%90%9D"
+  },
+  "3420": {
+   "file": "avatar/3420.png",
+   "match": "petbase_id",
+   "source_name": "厉毒修萝",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8E%89%E6%AF%92%E4%BF%AE%E8%90%9D"
+  },
+  "3430": {
+   "file": "avatar/3430.png",
+   "match": "petbase_id",
+   "source_name": "海枝枝（碧蓝珊瑚）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E6%9E%9D%E6%9E%9D%EF%BC%88%E7%A2%A7%E8%93%9D%E7%8F%8A%E7%91%9A%EF%BC%89"
+  },
+  "3431": {
+   "file": "avatar/3431.png",
+   "match": "petbase_id",
+   "source_name": "海枝枝（翠绿纶布）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E6%9E%9D%E6%9E%9D%EF%BC%88%E7%BF%A0%E7%BB%BF%E7%BA%B6%E5%B8%83%EF%BC%89"
+  },
+  "3432": {
+   "file": "avatar/3432.png",
+   "match": "petbase_id",
+   "source_name": "海枝枝（杏黄百合）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E6%9E%9D%E6%9E%9D%EF%BC%88%E6%9D%8F%E9%BB%84%E7%99%BE%E5%90%88%EF%BC%89"
+  },
+  "3433": {
+   "file": "avatar/3433.png",
+   "match": "petbase_id",
+   "source_name": "海枝枝（洋红沙丁）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E6%9E%9D%E6%9E%9D%EF%BC%88%E6%B4%8B%E7%BA%A2%E6%B2%99%E4%B8%81%EF%BC%89"
+  },
+  "3434": {
+   "file": "avatar/3434.png",
+   "match": "petbase_id",
+   "source_name": "小电企鹅",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%94%B5%E4%BC%81%E9%B9%85"
+  },
+  "3435": {
+   "file": "avatar/3435.png",
+   "match": "petbase_id",
+   "source_name": "电企鹅",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%B5%E4%BC%81%E9%B9%85"
+  },
+  "3436": {
+   "file": "avatar/3436.png",
+   "match": "petbase_id",
+   "source_name": "柴渣虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9F%B4%E6%B8%A3%E8%99%AB"
+  },
+  "3437": {
+   "file": "avatar/3437.png",
+   "match": "petbase_id",
+   "source_name": "燃薪虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%87%83%E8%96%AA%E8%99%AB"
+  },
+  "3438": {
+   "file": "avatar/3438.png",
+   "match": "petbase_id",
+   "source_name": "梦游（穿旧睡衣的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A2%A6%E6%B8%B8%EF%BC%88%E7%A9%BF%E6%97%A7%E7%9D%A1%E8%A1%A3%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3439": {
+   "file": "avatar/3439.png",
+   "match": "petbase_id",
+   "source_name": "梦悠悠（穿旧睡衣的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A2%A6%E6%82%A0%E6%82%A0%EF%BC%88%E7%A9%BF%E6%97%A7%E7%9D%A1%E8%A1%A3%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3440": {
+   "file": "avatar/3440.png",
+   "match": "petbase_id",
+   "source_name": "梦游（穿星星睡衣的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A2%A6%E6%B8%B8%EF%BC%88%E7%A9%BF%E6%98%9F%E6%98%9F%E7%9D%A1%E8%A1%A3%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3441": {
+   "file": "avatar/3441.png",
+   "match": "petbase_id",
+   "source_name": "梦悠悠（穿星星睡衣的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A2%A6%E6%82%A0%E6%82%A0%EF%BC%88%E7%A9%BF%E6%98%9F%E6%98%9F%E7%9D%A1%E8%A1%A3%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3442": {
+   "file": "avatar/3442.png",
+   "match": "petbase_id",
+   "source_name": "小星光（月光能量的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E6%98%9F%E5%85%89%EF%BC%88%E6%9C%88%E5%85%89%E8%83%BD%E9%87%8F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3443": {
+   "file": "avatar/3443.png",
+   "match": "petbase_id",
+   "source_name": "星光狮（月光能量的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%9F%E5%85%89%E7%8B%AE%EF%BC%88%E6%9C%88%E5%85%89%E8%83%BD%E9%87%8F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3444": {
+   "file": "avatar/3444.png",
+   "match": "petbase_id",
+   "source_name": "噼啪鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%99%BC%E5%95%AA%E9%B8%9F"
+  },
+  "3448": {
+   "file": "avatar/3448.png",
+   "match": "petbase_id",
+   "source_name": "晶石蜗（莲花刚玉的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E7%9F%B3%E8%9C%97%EF%BC%88%E8%8E%B2%E8%8A%B1%E5%88%9A%E7%8E%89%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3449": {
+   "file": "avatar/3449.png",
+   "match": "petbase_id",
+   "source_name": "晶石蜗（星彩榴石的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E7%9F%B3%E8%9C%97%EF%BC%88%E6%98%9F%E5%BD%A9%E6%A6%B4%E7%9F%B3%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3450": {
+   "file": "avatar/3450.png",
+   "match": "petbase_id",
+   "source_name": "晶石蜗（火山琉璃的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E7%9F%B3%E8%9C%97%EF%BC%88%E7%81%AB%E5%B1%B1%E7%90%89%E7%92%83%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3451": {
+   "file": "avatar/3451.png",
+   "match": "petbase_id",
+   "source_name": "晶石蜗（蓝锥矿的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E7%9F%B3%E8%9C%97%EF%BC%88%E8%93%9D%E9%94%A5%E7%9F%BF%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3452": {
+   "file": "avatar/3452.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（急急急鸭）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E6%80%A5%E6%80%A5%E6%80%A5%E9%B8%AD%EF%BC%89"
+  },
+  "3453": {
+   "file": "avatar/3453.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（等一等鸭）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E7%AD%89%E4%B8%80%E7%AD%89%E9%B8%AD%EF%BC%89"
+  },
+  "3454": {
+   "file": "avatar/3454.png",
+   "match": "petbase_id",
+   "source_name": "地鼠（储水时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%B0%E9%BC%A0%EF%BC%88%E5%82%A8%E6%B0%B4%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3455": {
+   "file": "avatar/3455.png",
+   "match": "petbase_id",
+   "source_name": "遁鼠（储水时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%81%81%E9%BC%A0%EF%BC%88%E5%82%A8%E6%B0%B4%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3456": {
+   "file": "avatar/3456.png",
+   "match": "petbase_id",
+   "source_name": "遁地鼠（储水时的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%81%81%E5%9C%B0%E9%BC%A0%EF%BC%88%E5%82%A8%E6%B0%B4%E6%97%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3457": {
+   "file": "avatar/3457.png",
+   "match": "petbase_id",
+   "source_name": "月牙雪熊",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%88%E7%89%99%E9%9B%AA%E7%86%8A"
+  },
+  "3458": {
+   "file": "avatar/3458.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（蓝莓巧克力口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E8%93%9D%E8%8E%93%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3459": {
+   "file": "avatar/3459.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（杨桃巧克力口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%9D%A8%E6%A1%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3460": {
+   "file": "avatar/3460.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（樱桃抹茶口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%A8%B1%E6%A1%83%E6%8A%B9%E8%8C%B6%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3461": {
+   "file": "avatar/3461.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（蓝莓抹茶口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E8%93%9D%E8%8E%93%E6%8A%B9%E8%8C%B6%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3462": {
+   "file": "avatar/3462.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（杨桃抹茶口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%9D%A8%E6%A1%83%E6%8A%B9%E8%8C%B6%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3463": {
+   "file": "avatar/3463.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（樱桃草莓口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%A8%B1%E6%A1%83%E8%8D%89%E8%8E%93%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3464": {
+   "file": "avatar/3464.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（蓝莓草莓口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E8%93%9D%E8%8E%93%E8%8D%89%E8%8E%93%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3465": {
+   "file": "avatar/3465.png",
+   "match": "petbase_id",
+   "source_name": "圣代甜甜（杨桃草莓口味）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E4%BB%A3%E7%94%9C%E7%94%9C%EF%BC%88%E6%9D%A8%E6%A1%83%E8%8D%89%E8%8E%93%E5%8F%A3%E5%91%B3%EF%BC%89"
+  },
+  "3466": {
+   "file": "avatar/3466.png",
+   "match": "petbase_id",
+   "source_name": "星云旅者",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%98%9F%E4%BA%91%E6%97%85%E8%80%85"
+  },
+  "3467": {
+   "file": "avatar/3467.png",
+   "match": "petbase_id",
+   "source_name": "小狮鹫（高山地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%8B%AE%E9%B9%AB%EF%BC%88%E9%AB%98%E5%B1%B1%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3468": {
+   "file": "avatar/3468.png",
+   "match": "petbase_id",
+   "source_name": "神圣狮鹫（高山地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A5%9E%E5%9C%A3%E7%8B%AE%E9%B9%AB%EF%BC%88%E9%AB%98%E5%B1%B1%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3469": {
+   "file": "avatar/3469.png",
+   "match": "petbase_id",
+   "source_name": "皇家狮鹫（高山地的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9A%87%E5%AE%B6%E7%8B%AE%E9%B9%AB%EF%BC%88%E9%AB%98%E5%B1%B1%E5%9C%B0%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3470": {
+   "file": "avatar/3470.png",
+   "match": "petbase_id",
+   "source_name": "化蝶（幽冥眼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8C%96%E8%9D%B6%EF%BC%88%E5%B9%BD%E5%86%A5%E7%9C%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3471": {
+   "file": "avatar/3471.png",
+   "match": "petbase_id",
+   "source_name": "化蝶（喵喵的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8C%96%E8%9D%B6%EF%BC%88%E5%96%B5%E5%96%B5%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3472": {
+   "file": "avatar/3472.png",
+   "match": "petbase_id",
+   "source_name": "化蝶（奇丽花的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8C%96%E8%9D%B6%EF%BC%88%E5%A5%87%E4%B8%BD%E8%8A%B1%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3473": {
+   "file": "avatar/3473.png",
+   "match": "petbase_id",
+   "source_name": "布瓜蝌",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E7%93%9C%E8%9D%8C"
+  },
+  "3474": {
+   "file": "avatar/3474.png",
+   "match": "petbase_id",
+   "source_name": "上岸蛙",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%8A%E5%B2%B8%E8%9B%99"
+  },
+  "3475": {
+   "file": "avatar/3475.png",
+   "match": "petbase_id",
+   "source_name": "海盔虫（磨损的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%B7%E7%9B%94%E8%99%AB%EF%BC%88%E7%A3%A8%E6%8D%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3476": {
+   "file": "avatar/3476.png",
+   "match": "petbase_id",
+   "source_name": "刺盔虫（磨损的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%BA%E7%9B%94%E8%99%AB%EF%BC%88%E7%A3%A8%E6%8D%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3477": {
+   "file": "avatar/3477.png",
+   "match": "petbase_id",
+   "source_name": "千棘盔（磨损的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%83%E6%A3%98%E7%9B%94%EF%BC%88%E7%A3%A8%E6%8D%9F%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3478": {
+   "file": "avatar/3478.png",
+   "match": "petbase_id",
+   "source_name": "香草甜甜（蓝莓饰品）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A6%99%E8%8D%89%E7%94%9C%E7%94%9C%EF%BC%88%E8%93%9D%E8%8E%93%E9%A5%B0%E5%93%81%EF%BC%89"
+  },
+  "3479": {
+   "file": "avatar/3479.png",
+   "match": "petbase_id",
+   "source_name": "香草甜甜（杨桃饰品）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A6%99%E8%8D%89%E7%94%9C%E7%94%9C%EF%BC%88%E6%9D%A8%E6%A1%83%E9%A5%B0%E5%93%81%EF%BC%89"
+  },
+  "3481": {
+   "file": "avatar/3481.png",
+   "match": "petbase_id",
+   "source_name": "暗影灵面（闭眼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%97%E5%BD%B1%E7%81%B5%E9%9D%A2%EF%BC%88%E9%97%AD%E7%9C%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3482": {
+   "file": "avatar/3482.png",
+   "match": "petbase_id",
+   "source_name": "幽冥眼（闭眼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BD%E5%86%A5%E7%9C%BC%EF%BC%88%E9%97%AD%E7%9C%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3483": {
+   "file": "avatar/3483.png",
+   "match": "petbase_id",
+   "source_name": "蓬叶虫（金黄的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%93%AC%E5%8F%B6%E8%99%AB%EF%BC%88%E9%87%91%E9%BB%84%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3484": {
+   "file": "avatar/3484.png",
+   "match": "petbase_id",
+   "source_name": "螺旋帕帕",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%9E%BA%E6%97%8B%E5%B8%95%E5%B8%95"
+  },
+  "3485": {
+   "file": "avatar/3485.png",
+   "match": "petbase_id",
+   "source_name": "落陨星兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%90%BD%E9%99%A8%E6%98%9F%E5%85%94"
+  },
+  "3486": {
+   "file": "avatar/3486.png",
+   "match": "petbase_id",
+   "source_name": "晶石蜗（烧蓝黄金的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%B6%E7%9F%B3%E8%9C%97%EF%BC%88%E7%83%A7%E8%93%9D%E9%BB%84%E9%87%91%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3487": {
+   "file": "avatar/3487.png",
+   "match": "petbase_id",
+   "source_name": "小丑豆豆",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E4%B8%91%E8%B1%86%E8%B1%86"
+  },
+  "3488": {
+   "file": "avatar/3488.png",
+   "match": "petbase_id",
+   "source_name": "小丑兔",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E4%B8%91%E5%85%94"
+  },
+  "3489": {
+   "file": "avatar/3489.png",
+   "match": "petbase_id",
+   "source_name": "小丑公爵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E4%B8%91%E5%85%AC%E7%88%B5"
+  },
+  "3490": {
+   "file": "avatar/3490.png",
+   "match": "petbase_id",
+   "source_name": "吸泥鸥",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%90%B8%E6%B3%A5%E9%B8%A5"
+  },
+  "3491": {
+   "file": "avatar/3491.png",
+   "match": "petbase_id",
+   "source_name": "泥吼牙",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B3%A5%E5%90%BC%E7%89%99"
+  },
+  "3492": {
+   "file": "avatar/3492.png",
+   "match": "petbase_id",
+   "source_name": "兽花蕾",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%85%BD%E8%8A%B1%E8%95%BE"
+  },
+  "3495": {
+   "file": "avatar/3495.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（燃了鸭）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E7%87%83%E4%BA%86%E9%B8%AD%EF%BC%89"
+  },
+  "3496": {
+   "file": "avatar/3496.png",
+   "match": "petbase_id",
+   "source_name": "旋叶虫（枯叶的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%97%8B%E5%8F%B6%E8%99%AB%EF%BC%88%E6%9E%AF%E5%8F%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3497": {
+   "file": "avatar/3497.png",
+   "match": "petbase_id",
+   "source_name": "蓬叶虫（枯叶的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%93%AC%E5%8F%B6%E8%99%AB%EF%BC%88%E6%9E%AF%E5%8F%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3498": {
+   "file": "avatar/3498.png",
+   "match": "petbase_id",
+   "source_name": "风滚暮虫（枯叶的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%8E%E6%BB%9A%E6%9A%AE%E8%99%AB%EF%BC%88%E6%9E%AF%E5%8F%B6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3499": {
+   "file": "avatar/3499.png",
+   "match": "petbase_id",
+   "source_name": "公平鸽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%85%AC%E5%B9%B3%E9%B8%BD"
+  },
+  "3500": {
+   "file": "avatar/3500.png",
+   "match": "exact_name",
+   "source_name": "石肤蜥",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E8%82%A4%E8%9C%A5"
+  },
+  "3501": {
+   "file": "avatar/3501.png",
+   "match": "exact_name",
+   "source_name": "石刺蜥",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9F%B3%E5%88%BA%E8%9C%A5"
+  },
+  "3506": {
+   "file": "avatar/3506.png",
+   "match": "petbase_id",
+   "source_name": "花怨鳗",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8A%B1%E6%80%A8%E9%B3%97"
+  },
+  "3509": {
+   "file": "avatar/3509.png",
+   "match": "petbase_id",
+   "source_name": "消波螺",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B6%88%E6%B3%A2%E8%9E%BA"
+  },
+  "3510": {
+   "file": "avatar/3510.png",
+   "match": "petbase_id",
+   "source_name": "嗜波螺",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%97%9C%E6%B3%A2%E8%9E%BA"
+  },
+  "3512": {
+   "file": "avatar/3512.png",
+   "match": "petbase_id",
+   "source_name": "消波螺（被污染的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B6%88%E6%B3%A2%E8%9E%BA%EF%BC%88%E8%A2%AB%E6%B1%A1%E6%9F%93%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3513": {
+   "file": "avatar/3513.png",
+   "match": "petbase_id",
+   "source_name": "嗜波螺（被污染的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%97%9C%E6%B3%A2%E8%9E%BA%EF%BC%88%E8%A2%AB%E6%B1%A1%E6%9F%93%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3516": {
+   "file": "avatar/3516.png",
+   "match": "exact_name",
+   "source_name": "板板壳",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%BF%E6%9D%BF%E5%A3%B3"
+  },
+  "3521": {
+   "file": "avatar/3521.png",
+   "match": "petbase_id",
+   "source_name": "里拉鳐",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%87%8C%E6%8B%89%E9%B3%90"
+  },
+  "3526": {
+   "file": "avatar/3526.png",
+   "match": "petbase_id",
+   "source_name": "抹茶布丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%8A%B9%E8%8C%B6%E5%B8%83%E4%B8%81"
+  },
+  "3527": {
+   "file": "avatar/3527.png",
+   "match": "petbase_id",
+   "source_name": "椰浆布丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A4%B0%E6%B5%86%E5%B8%83%E4%B8%81"
+  },
+  "3529": {
+   "file": "avatar/3529.png",
+   "match": "petbase_id",
+   "source_name": "号儿鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%B7%E5%84%BF%E9%B1%BC"
+  },
+  "3530": {
+   "file": "avatar/3530.png",
+   "match": "petbase_id",
+   "source_name": "圆号鱼",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%86%E5%8F%B7%E9%B1%BC"
+  },
+  "3532": {
+   "file": "avatar/3532.png",
+   "match": "petbase_id",
+   "source_name": "雪怪",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E6%80%AA"
+  },
+  "3533": {
+   "file": "avatar/3533.png",
+   "match": "petbase_id",
+   "source_name": "雪绒鸟",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%AA%E7%BB%92%E9%B8%9F"
+  },
+  "3534": {
+   "file": "avatar/3534.png",
+   "match": "petbase_id",
+   "source_name": "斑斑",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%96%91%E6%96%91"
+  },
+  "3536": {
+   "file": "avatar/3536.png",
+   "match": "petbase_id",
+   "source_name": "乌达（极昼的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%8C%E8%BE%BE%EF%BC%88%E6%9E%81%E6%98%BC%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3539": {
+   "file": "avatar/3539.png",
+   "match": "petbase_id",
+   "source_name": "乌达（极夜的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%8C%E8%BE%BE%EF%BC%88%E6%9E%81%E5%A4%9C%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3540": {
+   "file": "avatar/3540.png",
+   "match": "petbase_id",
+   "source_name": "迷你乌（极夜的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%BF%B7%E4%BD%A0%E4%B9%8C%EF%BC%88%E6%9E%81%E5%A4%9C%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3541": {
+   "file": "avatar/3541.png",
+   "match": "petbase_id",
+   "source_name": "乌拉塔（极夜的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%8C%E6%8B%89%E5%A1%94%EF%BC%88%E6%9E%81%E5%A4%9C%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3546": {
+   "file": "avatar/3546.png",
+   "match": "petbase_id",
+   "source_name": "圣剑-X",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E5%89%91-X"
+  },
+  "3547": {
+   "file": "avatar/3547.png",
+   "match": "petbase_id",
+   "source_name": "帕帕斯卡",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%95%E5%B8%95%E6%96%AF%E5%8D%A1"
+  },
+  "3550": {
+   "file": "avatar/3550.png",
+   "match": "petbase_id",
+   "source_name": "棋棋（白子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E6%A3%8B%EF%BC%88%E7%99%BD%E5%AD%90%EF%BC%89"
+  },
+  "3551": {
+   "file": "avatar/3551.png",
+   "match": "petbase_id",
+   "source_name": "棋骑士（白子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E9%AA%91%E5%A3%AB%EF%BC%88%E7%99%BD%E5%AD%90%EF%BC%89"
+  },
+  "3554": {
+   "file": "avatar/3554.png",
+   "match": "petbase_id",
+   "source_name": "棋祈督（白子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E7%A5%88%E7%9D%A3%EF%BC%88%E7%99%BD%E5%AD%90%EF%BC%89"
+  },
+  "3555": {
+   "file": "avatar/3555.png",
+   "match": "petbase_id",
+   "source_name": "棋棋（黑子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E6%A3%8B%EF%BC%88%E9%BB%91%E5%AD%90%EF%BC%89"
+  },
+  "3557": {
+   "file": "avatar/3557.png",
+   "match": "petbase_id",
+   "source_name": "棋绮后（黑子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E7%BB%AE%E5%90%8E%EF%BC%88%E9%BB%91%E5%AD%90%EF%BC%89"
+  },
+  "3558": {
+   "file": "avatar/3558.png",
+   "match": "petbase_id",
+   "source_name": "棋齐垒（黑子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E9%BD%90%E5%9E%92%EF%BC%88%E9%BB%91%E5%AD%90%EF%BC%89"
+  },
+  "3568": {
+   "file": "avatar/3568.png",
+   "match": "petbase_id",
+   "source_name": "小黑猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E9%BB%91%E7%8C%AB"
+  },
+  "3571": {
+   "file": "avatar/3571.png",
+   "match": "petbase_id",
+   "source_name": "黑羽夫人",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%BB%91%E7%BE%BD%E5%A4%AB%E4%BA%BA"
+  },
+  "3572": {
+   "file": "avatar/3572.png",
+   "match": "petbase_id",
+   "source_name": "爆焰仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%88%86%E7%84%B0%E4%BB%94"
+  },
+  "3573": {
+   "file": "avatar/3573.png",
+   "match": "petbase_id",
+   "source_name": "爆焰喷喷",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%88%86%E7%84%B0%E5%96%B7%E5%96%B7"
+  },
+  "3574": {
+   "file": "avatar/3574.png",
+   "match": "petbase_id",
+   "source_name": "热团团",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%AD%E5%9B%A2%E5%9B%A2"
+  },
+  "3575": {
+   "file": "avatar/3575.png",
+   "match": "petbase_id",
+   "source_name": "焰米龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%84%B0%E7%B1%B3%E9%BE%99"
+  },
+  "3576": {
+   "file": "avatar/3576.png",
+   "match": "petbase_id",
+   "source_name": "圣凯布米龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E5%87%AF%E5%B8%83%E7%B1%B3%E9%BE%99"
+  },
+  "3577": {
+   "file": "avatar/3577.png",
+   "match": "petbase_id",
+   "source_name": "墨鱿士",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A2%A8%E9%B1%BF%E5%A3%AB"
+  },
+  "3578": {
+   "file": "avatar/3578.png",
+   "match": "petbase_id",
+   "source_name": "混乱鱿彩",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B7%B7%E4%B9%B1%E9%B1%BF%E5%BD%A9"
+  },
+  "3579": {
+   "file": "avatar/3579.png",
+   "match": "petbase_id",
+   "source_name": "秩序鱿墨",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A7%A9%E5%BA%8F%E9%B1%BF%E5%A2%A8"
+  },
+  "3582": {
+   "file": "avatar/3582.png",
+   "match": "petbase_id",
+   "source_name": "刺轮砣（下弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%BA%E8%BD%AE%E7%A0%A3%EF%BC%88%E4%B8%8B%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3583": {
+   "file": "avatar/3583.png",
+   "match": "petbase_id",
+   "source_name": "月亮砣（下弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%88%E4%BA%AE%E7%A0%A3%EF%BC%88%E4%B8%8B%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3584": {
+   "file": "avatar/3584.png",
+   "match": "petbase_id",
+   "source_name": "刺轮砣（上弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%88%BA%E8%BD%AE%E7%A0%A3%EF%BC%88%E4%B8%8A%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3585": {
+   "file": "avatar/3585.png",
+   "match": "petbase_id",
+   "source_name": "月亮砣（上弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%88%E4%BA%AE%E7%A0%A3%EF%BC%88%E4%B8%8A%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3589": {
+   "file": "avatar/3589.png",
+   "match": "petbase_id",
+   "source_name": "玳龟",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8E%B3%E9%BE%9F"
+  },
+  "3590": {
+   "file": "avatar/3590.png",
+   "match": "petbase_id",
+   "source_name": "玳塔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8E%B3%E5%A1%94"
+  },
+  "3591": {
+   "file": "avatar/3591.png",
+   "match": "petbase_id",
+   "source_name": "十字蝌蚪",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%81%E5%AD%97%E8%9D%8C%E8%9A%AA"
+  },
+  "3592": {
+   "file": "avatar/3592.png",
+   "match": "petbase_id",
+   "source_name": "十字蛙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%81%E5%AD%97%E8%9B%99"
+  },
+  "3593": {
+   "file": "avatar/3593.png",
+   "match": "petbase_id",
+   "source_name": "深渊蛙",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B7%B1%E6%B8%8A%E8%9B%99"
+  },
+  "3594": {
+   "file": "avatar/3594.png",
+   "match": "petbase_id",
+   "source_name": "松仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%BE%E4%BB%94"
+  },
+  "3595": {
+   "file": "avatar/3595.png",
+   "match": "petbase_id",
+   "source_name": "松叶羊",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9D%BE%E5%8F%B6%E7%BE%8A"
+  },
+  "3596": {
+   "file": "avatar/3596.png",
+   "match": "petbase_id",
+   "source_name": "针叶巡林",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%88%E5%8F%B6%E5%B7%A1%E6%9E%97"
+  },
+  "3597": {
+   "file": "avatar/3597.png",
+   "match": "petbase_id",
+   "source_name": "水滴蛇",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%B4%E6%BB%B4%E8%9B%87"
+  },
+  "3598": {
+   "file": "avatar/3598.png",
+   "match": "petbase_id",
+   "source_name": "水蛇锁",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B0%B4%E8%9B%87%E9%94%81"
+  },
+  "3599": {
+   "file": "avatar/3599.png",
+   "match": "petbase_id",
+   "source_name": "游蛇魔使",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B8%B8%E8%9B%87%E9%AD%94%E4%BD%BF"
+  },
+  "3600": {
+   "file": "avatar/3600.png",
+   "match": "petbase_id",
+   "source_name": "小勇狮",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E5%8B%87%E7%8B%AE"
+  },
+  "3601": {
+   "file": "avatar/3601.png",
+   "match": "petbase_id",
+   "source_name": "炽焰狮",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%82%BD%E7%84%B0%E7%8B%AE"
+  },
+  "3602": {
+   "file": "avatar/3602.png",
+   "match": "petbase_id",
+   "source_name": "炽心勇狮",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%82%BD%E5%BF%83%E5%8B%87%E7%8B%AE"
+  },
+  "3603": {
+   "file": "avatar/3603.png",
+   "match": "petbase_id",
+   "source_name": "毛头小蛛",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%AF%9B%E5%A4%B4%E5%B0%8F%E8%9B%9B"
+  },
+  "3604": {
+   "file": "avatar/3604.png",
+   "match": "petbase_id",
+   "source_name": "捕尘长绒",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%8D%95%E5%B0%98%E9%95%BF%E7%BB%92"
+  },
+  "3605": {
+   "file": "avatar/3605.png",
+   "match": "petbase_id",
+   "source_name": "食尘短绒",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%9F%E5%B0%98%E7%9F%AD%E7%BB%92"
+  },
+  "3606": {
+   "file": "avatar/3606.png",
+   "match": "petbase_id",
+   "source_name": "画精灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%BB%E7%B2%BE%E7%81%B5"
+  },
+  "3607": {
+   "file": "avatar/3607.png",
+   "match": "petbase_id",
+   "source_name": "画像守护",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%BB%E5%83%8F%E5%AE%88%E6%8A%A4"
+  },
+  "3608": {
+   "file": "avatar/3608.png",
+   "match": "petbase_id",
+   "source_name": "画间法师手",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%BB%E9%97%B4%E6%B3%95%E5%B8%88%E6%89%8B"
+  },
+  "3609": {
+   "file": "avatar/3609.png",
+   "match": "petbase_id",
+   "source_name": "画间沉铁兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%94%BB%E9%97%B4%E6%B2%89%E9%93%81%E5%85%BD"
+  },
+  "3610": {
+   "file": "avatar/3610.png",
+   "match": "petbase_id",
+   "source_name": "书魔虫",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%A6%E9%AD%94%E8%99%AB"
+  },
+  "3611": {
+   "file": "avatar/3611.png",
+   "match": "petbase_id",
+   "source_name": "书卷守护",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B9%A6%E5%8D%B7%E5%AE%88%E6%8A%A4"
+  },
+  "3612": {
+   "file": "avatar/3612.png",
+   "match": "petbase_id",
+   "source_name": "古卷执政官",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%A4%E5%8D%B7%E6%89%A7%E6%94%BF%E5%AE%98"
+  },
+  "3613": {
+   "file": "avatar/3613.png",
+   "match": "petbase_id",
+   "source_name": "古卷匣魔像",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%A4%E5%8D%B7%E5%8C%A3%E9%AD%94%E5%83%8F"
+  },
+  "3614": {
+   "file": "avatar/3614.png",
+   "match": "petbase_id",
+   "source_name": "嗜光嗡嗡",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%97%9C%E5%85%89%E5%97%A1%E5%97%A1"
+  },
+  "3615": {
+   "file": "avatar/3615.png",
+   "match": "petbase_id",
+   "source_name": "窃光蚊",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%AA%83%E5%85%89%E8%9A%8A"
+  },
+  "3616": {
+   "file": "avatar/3616.png",
+   "match": "petbase_id",
+   "source_name": "不咕钟",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%B8%8D%E5%92%95%E9%92%9F"
+  },
+  "3617": {
+   "file": "avatar/3617.png",
+   "match": "petbase_id",
+   "source_name": "溯源钟",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%BA%AF%E6%BA%90%E9%92%9F"
+  },
+  "3618": {
+   "file": "avatar/3618.png",
+   "match": "petbase_id",
+   "source_name": "小箱怪",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E7%AE%B1%E6%80%AA"
+  },
+  "3619": {
+   "file": "avatar/3619.png",
+   "match": "petbase_id",
+   "source_name": "迷迷箱怪",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%BF%B7%E8%BF%B7%E7%AE%B1%E6%80%AA"
+  },
+  "3620": {
+   "file": "avatar/3620.png",
+   "match": "petbase_id",
+   "source_name": "学院呱呱",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AD%A6%E9%99%A2%E5%91%B1%E5%91%B1"
+  },
+  "3659": {
+   "file": "avatar/3659.png",
+   "match": "petbase_id",
+   "source_name": "加油海葵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8A%A0%E6%B2%B9%E6%B5%B7%E8%91%B5"
+  },
+  "3660": {
+   "file": "avatar/3660.png",
+   "match": "petbase_id",
+   "source_name": "加油蟹（两只海葵的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8A%A0%E6%B2%B9%E8%9F%B9%EF%BC%88%E4%B8%A4%E5%8F%AA%E6%B5%B7%E8%91%B5%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3663": {
+   "file": "avatar/3663.png",
+   "match": "petbase_id",
+   "source_name": "量风碗",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%87%8F%E9%A3%8E%E7%A2%97"
+  },
+  "3664": {
+   "file": "avatar/3664.png",
+   "match": "petbase_id",
+   "source_name": "测风蝉",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%8B%E9%A3%8E%E8%9D%89"
+  },
+  "3675": {
+   "file": "avatar/3675.png",
+   "match": "petbase_id",
+   "source_name": "守夜烛",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AE%88%E5%A4%9C%E7%83%9B"
+  },
+  "3676": {
+   "file": "avatar/3676.png",
+   "match": "petbase_id",
+   "source_name": "流明坎德拉",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B5%81%E6%98%8E%E5%9D%8E%E5%BE%B7%E6%8B%89"
+  },
+  "3677": {
+   "file": "avatar/3677.png",
+   "match": "petbase_id",
+   "source_name": "烟花团",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%9F%E8%8A%B1%E5%9B%A2"
+  },
+  "3678": {
+   "file": "avatar/3678.png",
+   "match": "petbase_id",
+   "source_name": "烟花伯爵",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%9F%E8%8A%B1%E4%BC%AF%E7%88%B5"
+  },
+  "3683": {
+   "file": "avatar/3683.png",
+   "match": "petbase_id",
+   "source_name": "咕咕帽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%95%E5%92%95%E5%B8%BD"
+  },
+  "3684": {
+   "file": "avatar/3684.png",
+   "match": "petbase_id",
+   "source_name": "咕德帽帽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%95%E5%BE%B7%E5%B8%BD%E5%B8%BD"
+  },
+  "3697": {
+   "file": "avatar/3697.png",
+   "match": "petbase_id",
+   "source_name": "稻草人",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A8%BB%E8%8D%89%E4%BA%BA"
+  },
+  "3698": {
+   "file": "avatar/3698.png",
+   "match": "petbase_id",
+   "source_name": "稻草守护者",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A8%BB%E8%8D%89%E5%AE%88%E6%8A%A4%E8%80%85"
+  },
+  "3704": {
+   "file": "avatar/3704.png",
+   "match": "petbase_id",
+   "source_name": "优优",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%98%E4%BC%98"
+  },
+  "3705": {
+   "file": "avatar/3705.png",
+   "match": "petbase_id",
+   "source_name": "绒光优优",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%BB%92%E5%85%89%E4%BC%98%E4%BC%98"
+  },
+  "3706": {
+   "file": "avatar/3706.png",
+   "match": "petbase_id",
+   "source_name": "蜜果骸",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%9C%9C%E6%9E%9C%E9%AA%B8"
+  },
+  "3707": {
+   "file": "avatar/3707.png",
+   "match": "petbase_id",
+   "source_name": "半朽蜜果灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%8A%E6%9C%BD%E8%9C%9C%E6%9E%9C%E7%81%B5"
+  },
+  "3708": {
+   "file": "avatar/3708.png",
+   "match": "petbase_id",
+   "source_name": "小鼓象",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E9%BC%93%E8%B1%A1"
+  },
+  "3709": {
+   "file": "avatar/3709.png",
+   "match": "petbase_id",
+   "source_name": "巨鼓象",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B7%A8%E9%BC%93%E8%B1%A1"
+  },
+  "3710": {
+   "file": "avatar/3710.png",
+   "match": "petbase_id",
+   "source_name": "咬咬小子",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%92%AC%E5%92%AC%E5%B0%8F%E5%AD%90"
+  },
+  "3711": {
+   "file": "avatar/3711.png",
+   "match": "petbase_id",
+   "source_name": "胡桃王子",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%83%A1%E6%A1%83%E7%8E%8B%E5%AD%90"
+  },
+  "3718": {
+   "file": "avatar/3718.png",
+   "match": "petbase_id",
+   "source_name": "足尖元件",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B6%B3%E5%B0%96%E5%85%83%E4%BB%B6"
+  },
+  "3719": {
+   "file": "avatar/3719.png",
+   "match": "petbase_id",
+   "source_name": "离心舞者",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A6%BB%E5%BF%83%E8%88%9E%E8%80%85"
+  },
+  "3729": {
+   "file": "avatar/3729.png",
+   "match": "petbase_id",
+   "source_name": "猴麦仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8C%B4%E9%BA%A6%E4%BB%94"
+  },
+  "3730": {
+   "file": "avatar/3730.png",
+   "match": "petbase_id",
+   "source_name": "音碟吼",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9F%B3%E7%A2%9F%E5%90%BC"
+  },
+  "3736": {
+   "file": "avatar/3736.png",
+   "match": "petbase_id",
+   "source_name": "炫光迪迪",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%82%AB%E5%85%89%E8%BF%AA%E8%BF%AA"
+  },
+  "3737": {
+   "file": "avatar/3737.png",
+   "match": "petbase_id",
+   "source_name": "霹雳迪迪",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9C%B9%E9%9B%B3%E8%BF%AA%E8%BF%AA"
+  },
+  "3740": {
+   "file": "avatar/3740.png",
+   "match": "petbase_id",
+   "source_name": "宝藏小狐",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AE%9D%E8%97%8F%E5%B0%8F%E7%8B%90"
+  },
+  "3741": {
+   "file": "avatar/3741.png",
+   "match": "petbase_id",
+   "source_name": "宝藏沙狐",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%AE%9D%E8%97%8F%E6%B2%99%E7%8B%90"
+  },
+  "3742": {
+   "file": "avatar/3742.png",
+   "match": "petbase_id",
+   "source_name": "鸭吉吉（起来鸭）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%EF%BC%88%E8%B5%B7%E6%9D%A5%E9%B8%AD%EF%BC%89"
+  },
+  "3743": {
+   "file": "avatar/3743.png",
+   "match": "petbase_id",
+   "source_name": "加油蟹（单只海葵的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8A%A0%E6%B2%B9%E8%9F%B9%EF%BC%88%E5%8D%95%E5%8F%AA%E6%B5%B7%E8%91%B5%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "3744": {
+   "file": "avatar/3744.png",
+   "match": "petbase_id",
+   "source_name": "火红尾",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E7%BA%A2%E5%B0%BE"
+  },
+  "3745": {
+   "file": "avatar/3745.png",
+   "match": "petbase_id",
+   "source_name": "雅丹鬃",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9B%85%E4%B8%B9%E9%AC%83"
+  },
+  "3746": {
+   "file": "avatar/3746.png",
+   "match": "petbase_id",
+   "source_name": "睡铃雪影娃娃",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%9D%A1%E9%93%83%E9%9B%AA%E5%BD%B1%E5%A8%83%E5%A8%83"
+  },
+  "3747": {
+   "file": "avatar/3747.png",
+   "match": "petbase_id",
+   "source_name": "莫比乌乌",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8E%AB%E6%AF%94%E4%B9%8C%E4%B9%8C"
+  },
+  "3748": {
+   "file": "avatar/3748.png",
+   "match": "petbase_id",
+   "source_name": "克莱因龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%85%8B%E8%8E%B1%E5%9B%A0%E9%BE%99"
+  },
+  "3749": {
+   "file": "avatar/3749.png",
+   "match": "petbase_id",
+   "source_name": "森豆丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%AE%E8%B1%86%E4%B8%81"
+  },
+  "3750": {
+   "file": "avatar/3750.png",
+   "match": "petbase_id",
+   "source_name": "森蛮人",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%AE%E8%9B%AE%E4%BA%BA"
+  },
+  "3751": {
+   "file": "avatar/3751.png",
+   "match": "petbase_id",
+   "source_name": "森巨人",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%AE%E5%B7%A8%E4%BA%BA"
+  },
+  "3752": {
+   "file": "avatar/3752.png",
+   "match": "exact_name",
+   "source_name": "叮叮卯",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%AE%E5%8F%AE%E5%8D%AF"
+  },
+  "3753": {
+   "file": "avatar/3753.png",
+   "match": "exact_name",
+   "source_name": "飞飞钥",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%9E%E9%A3%9E%E9%92%A5"
+  },
+  "3754": {
+   "file": "avatar/3754.png",
+   "match": "petbase_id",
+   "source_name": "火豆丁",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E8%B1%86%E4%B8%81"
+  },
+  "3755": {
+   "file": "avatar/3755.png",
+   "match": "petbase_id",
+   "source_name": "火蛮人",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E8%9B%AE%E4%BA%BA"
+  },
+  "3756": {
+   "file": "avatar/3756.png",
+   "match": "petbase_id",
+   "source_name": "火巨人",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%81%AB%E5%B7%A8%E4%BA%BA"
+  },
+  "3757": {
+   "file": "avatar/3757.png",
+   "match": "petbase_id",
+   "source_name": "点点",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%82%B9%E7%82%B9"
+  },
+  "3758": {
+   "file": "avatar/3758.png",
+   "match": "petbase_id",
+   "source_name": "珀尔鼬",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%8F%80%E5%B0%94%E9%BC%AC"
+  },
+  "3759": {
+   "file": "avatar/3759.png",
+   "match": "petbase_id",
+   "source_name": "诅咒狼灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%AF%85%E5%92%92%E7%8B%BC%E7%81%B5"
+  },
+  "3760": {
+   "file": "avatar/3760.png",
+   "match": "petbase_id",
+   "source_name": "苞米仔",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%8B%9E%E7%B1%B3%E4%BB%94"
+  },
+  "3764": {
+   "file": "avatar/3764.png",
+   "match": "petbase_id",
+   "source_name": "新月鹭",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%96%B0%E6%9C%88%E9%B9%AD"
+  },
+  "3765": {
+   "file": "avatar/3765.png",
+   "match": "petbase_id",
+   "source_name": "月辉鹭",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%88%E8%BE%89%E9%B9%AD"
+  },
+  "3766": {
+   "file": "avatar/3766.png",
+   "match": "petbase_id",
+   "source_name": "月使鹭纳",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9C%88%E4%BD%BF%E9%B9%AD%E7%BA%B3"
+  },
+  "3767": {
+   "file": "avatar/3767.png",
+   "match": "petbase_id",
+   "source_name": "章脑丸",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%AB%A0%E8%84%91%E4%B8%B8"
+  },
+  "3768": {
+   "file": "avatar/3768.png",
+   "match": "petbase_id",
+   "source_name": "智辉章脑",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%99%BA%E8%BE%89%E7%AB%A0%E8%84%91"
+  },
+  "3771": {
+   "file": "avatar/3771.png",
+   "match": "petbase_id",
+   "source_name": "小浣蛋",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B0%8F%E6%B5%A3%E8%9B%8B"
+  },
+  "3772": {
+   "file": "avatar/3772.png",
+   "match": "petbase_id",
+   "source_name": "黑手浣熊",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%BB%91%E6%89%8B%E6%B5%A3%E7%86%8A"
+  },
+  "3773": {
+   "file": "avatar/3773.png",
+   "match": "petbase_id",
+   "source_name": "幽铃",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BD%E9%93%83"
+  },
+  "3774": {
+   "file": "avatar/3774.png",
+   "match": "petbase_id",
+   "source_name": "摇铃魔偶",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%91%87%E9%93%83%E9%AD%94%E5%81%B6"
+  },
+  "3775": {
+   "file": "avatar/3775.png",
+   "match": "petbase_id",
+   "source_name": "布灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E7%81%B5"
+  },
+  "3776": {
+   "file": "avatar/3776.png",
+   "match": "petbase_id",
+   "source_name": "布灵布灵",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B8%83%E7%81%B5%E5%B8%83%E7%81%B5"
+  },
+  "3799": {
+   "file": "avatar/3799.png",
+   "match": "direct_petbase_id",
+   "source_name": "地银链",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3800": {
+   "file": "avatar/3800.png",
+   "match": "direct_petbase_id",
+   "source_name": "地底银鳞",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3801": {
+   "file": "avatar/3801.png",
+   "match": "direct_petbase_id",
+   "source_name": "地绡银龙",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3802": {
+   "file": "avatar/3802.png",
+   "match": "direct_petbase_id",
+   "source_name": "沉金兽",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3803": {
+   "file": "avatar/3803.png",
+   "match": "direct_petbase_id",
+   "source_name": "龙头金",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3804": {
+   "file": "avatar/3804.png",
+   "match": "direct_petbase_id",
+   "source_name": "龙嵴金脉",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3805": {
+   "file": "avatar/3805.png",
+   "match": "direct_petbase_id",
+   "source_name": "乐乐鲨",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3806": {
+   "file": "avatar/3806.png",
+   "match": "direct_petbase_id",
+   "source_name": "阿瓦鲨",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3807": {
+   "file": "avatar/3807.png",
+   "match": "direct_petbase_id",
+   "source_name": "阿瓦鲨",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3808": {
+   "file": "avatar/3808.png",
+   "match": "direct_petbase_id",
+   "source_name": "蛋包蛋",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3809": {
+   "file": "avatar/3809.png",
+   "match": "direct_petbase_id",
+   "source_name": "鸡麻麻",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3810": {
+   "file": "avatar/3810.png",
+   "match": "direct_petbase_id",
+   "source_name": "蟹蟹椰",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3811": {
+   "file": "avatar/3811.png",
+   "match": "direct_petbase_id",
+   "source_name": "沙咔蟹",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3812": {
+   "file": "avatar/3812.png",
+   "match": "direct_petbase_id",
+   "source_name": "鲸羽",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3813": {
+   "file": "avatar/3813.png",
+   "match": "direct_petbase_id",
+   "source_name": "圆环鲸羽",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3814": {
+   "file": "avatar/3814.png",
+   "match": "direct_petbase_id",
+   "source_name": "豆粒鹅",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3815": {
+   "file": "avatar/3815.png",
+   "match": "direct_petbase_id",
+   "source_name": "刨雪鹅",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3816": {
+   "file": "avatar/3816.png",
+   "match": "direct_petbase_id",
+   "source_name": "西瓜虫",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3817": {
+   "file": "avatar/3817.png",
+   "match": "direct_petbase_id",
+   "source_name": "冬虫夏瓜",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3818": {
+   "file": "avatar/3818.png",
+   "match": "direct_petbase_id",
+   "source_name": "小剪影",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3819": {
+   "file": "avatar/3819.png",
+   "match": "direct_petbase_id",
+   "source_name": "影子剪纸",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3820": {
+   "file": "avatar/3820.png",
+   "match": "direct_petbase_id",
+   "source_name": "滴溜豚",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3821": {
+   "file": "avatar/3821.png",
+   "match": "direct_petbase_id",
+   "source_name": "滴廿豚",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3822": {
+   "file": "avatar/3822.png",
+   "match": "direct_petbase_id",
+   "source_name": "呆呆铃",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3823": {
+   "file": "avatar/3823.png",
+   "match": "direct_petbase_id",
+   "source_name": "跳跳铃",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "3824": {
+   "file": "avatar/3824.png",
+   "match": "direct_petbase_id",
+   "source_name": "铃兰夫人",
+   "source_url": "https://wiki.biligame.com/nrc/精灵图鉴"
+  },
+  "5001": {
+   "file": "avatar/5001.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5002": {
+   "file": "avatar/5002.png",
+   "match": "exact_name",
+   "source_name": "彩虹独角兽",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%BD%A9%E8%99%B9%E7%8B%AC%E8%A7%92%E5%85%BD"
+  },
+  "5003": {
+   "file": "avatar/5003.png",
+   "match": "exact_name",
+   "source_name": "叶冕魔力猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8F%B6%E5%86%95%E9%AD%94%E5%8A%9B%E7%8C%AB"
+  },
+  "5004": {
+   "file": "avatar/5004.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "蹦蹦果（海神球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E6%9E%9C%EF%BC%88%E6%B5%B7%E7%A5%9E%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "5005": {
+   "file": "avatar/5005.png",
+   "match": "exact_name",
+   "source_name": "奇丽果",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%87%E4%B8%BD%E6%9E%9C"
+  },
+  "5006": {
+   "file": "avatar/5006.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5007": {
+   "file": "avatar/5007.png",
+   "match": "exact_name",
+   "source_name": "黑猫密探",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%BB%91%E7%8C%AB%E5%AF%86%E6%8E%A2"
+  },
+  "5008": {
+   "file": "avatar/5008.png",
+   "match": "exact_name",
+   "source_name": "迷嶂布莱克",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%BF%B7%E5%B6%82%E5%B8%83%E8%8E%B1%E5%85%8B"
+  },
+  "5009": {
+   "file": "avatar/5009.png",
+   "match": "exact_name",
+   "source_name": "祭礼巨像",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A5%AD%E7%A4%BC%E5%B7%A8%E5%83%8F"
+  },
+  "5011": {
+   "file": "avatar/5011.png",
+   "match": "exact_name",
+   "source_name": "神谕鲨",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%A5%9E%E8%B0%95%E9%B2%A8"
+  },
+  "5012": {
+   "file": "avatar/5012.png",
+   "match": "exact_name",
+   "source_name": "千棘海针",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%83%E6%A3%98%E6%B5%B7%E9%92%88"
+  },
+  "5014": {
+   "file": "avatar/5014.png",
+   "match": "exact_name",
+   "source_name": "霜翼领主",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9C%9C%E7%BF%BC%E9%A2%86%E4%B8%BB"
+  },
+  "5015": {
+   "file": "avatar/5015.png",
+   "match": "exact_name",
+   "source_name": "女王蜂",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%A5%B3%E7%8E%8B%E8%9C%82"
+  },
+  "5017": {
+   "file": "avatar/5017.png",
+   "match": "exact_name",
+   "source_name": "烈火战神",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%88%E7%81%AB%E6%88%98%E7%A5%9E"
+  },
+  "5019": {
+   "file": "avatar/5019.png",
+   "match": "exact_name",
+   "source_name": "幻影荆棘",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%B9%BB%E5%BD%B1%E8%8D%86%E6%A3%98"
+  },
+  "5022": {
+   "file": "avatar/5022.png",
+   "match": "exact_name",
+   "source_name": "伊兰龙",
+   "source_url": "https://wiki.biligame.com/nrc/%E4%BC%8A%E5%85%B0%E9%BE%99"
+  },
+  "5023": {
+   "file": "avatar/5023.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5025": {
+   "file": "avatar/5025.png",
+   "match": "exact_name",
+   "source_name": "圣光迪莫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E5%85%89%E8%BF%AA%E8%8E%AB"
+  },
+  "5027": {
+   "file": "avatar/5027.png",
+   "match": "exact_name",
+   "source_name": "圣火迪莫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E7%81%AB%E8%BF%AA%E8%8E%AB"
+  },
+  "5028": {
+   "file": "avatar/5028.png",
+   "match": "exact_name",
+   "source_name": "圣水迪莫",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%9C%A3%E6%B0%B4%E8%BF%AA%E8%8E%AB"
+  },
+  "5029": {
+   "file": "avatar/5029.png",
+   "match": "exact_name",
+   "source_name": "千棘海针",
+   "source_url": "https://wiki.biligame.com/nrc/%E5%8D%83%E6%A3%98%E6%B5%B7%E9%92%88"
+  },
+  "5031": {
+   "file": "avatar/5031.png",
+   "match": "exact_name",
+   "source_name": "霜翼领主",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9C%9C%E7%BF%BC%E9%A2%86%E4%B8%BB"
+  },
+  "5032": {
+   "file": "avatar/5032.png",
+   "match": "exact_name",
+   "source_name": "霜翼领主",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%9C%9C%E7%BF%BC%E9%A2%86%E4%B8%BB"
+  },
+  "5035": {
+   "file": "avatar/5035.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "蹦蹦果（海神球形态）",
+   "source_url": "https://wiki.biligame.com/nrc/%E8%B9%A6%E8%B9%A6%E6%9E%9C%EF%BC%88%E6%B5%B7%E7%A5%9E%E7%90%83%E5%BD%A2%E6%80%81%EF%BC%89"
+  },
+  "5036": {
+   "file": "avatar/5036.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5037": {
+   "file": "avatar/5037.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5038": {
+   "file": "avatar/5038.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5039": {
+   "file": "avatar/5039.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5040": {
+   "file": "avatar/5040.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5041": {
+   "file": "avatar/5041.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5042": {
+   "file": "avatar/5042.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5043": {
+   "file": "avatar/5043.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5044": {
+   "file": "avatar/5044.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5045": {
+   "file": "avatar/5045.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5046": {
+   "file": "avatar/5046.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "棋契陛下（白棋棋骑士分支）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%A3%8B%E5%A5%91%E9%99%9B%E4%B8%8B%EF%BC%88%E7%99%BD%E6%A3%8B%E6%A3%8B%E9%AA%91%E5%A3%AB%E5%88%86%E6%94%AF%EF%BC%89"
+  },
+  "5047": {
+   "file": "avatar/5047.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5048": {
+   "file": "avatar/5048.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5049": {
+   "file": "avatar/5049.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5050": {
+   "file": "avatar/5050.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5051": {
+   "file": "avatar/5051.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "钻石蜗（西瓜碧玺的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%92%BB%E7%9F%B3%E8%9C%97%EF%BC%88%E8%A5%BF%E7%93%9C%E7%A2%A7%E7%8E%BA%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5052": {
+   "file": "avatar/5052.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "鸭吉吉国王（蓬松的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%B8%AD%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B%EF%BC%88%E8%93%AC%E6%9D%BE%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5053": {
+   "file": "avatar/5053.png",
+   "match": "petbase_id",
+   "source_name": "深渊罗隐",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B7%B1%E6%B8%8A%E7%BD%97%E9%9A%90"
+  },
+  "5054": {
+   "file": "avatar/5054.png",
+   "match": "petbase_id",
+   "source_name": "高帽鹬者",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%AB%98%E5%B8%BD%E9%B9%AC%E8%80%85"
+  },
+  "5055": {
+   "file": "avatar/5055.png",
+   "match": "exact_name",
+   "source_name": "恶魔男爵",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%81%B6%E9%AD%94%E7%94%B7%E7%88%B5"
+  },
+  "5056": {
+   "file": "avatar/5056.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "暮风隐者（金黄的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%AE%E9%A3%8E%E9%9A%90%E8%80%85%EF%BC%88%E9%87%91%E9%BB%84%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5057": {
+   "file": "avatar/5057.png",
+   "match": "exact_name",
+   "source_name": "淤泥乌泽",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%B7%A4%E6%B3%A5%E4%B9%8C%E6%B3%BD"
+  },
+  "5059": {
+   "file": "avatar/5059.png",
+   "match": "exact_name",
+   "source_name": "暗夜颅主",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%97%E5%A4%9C%E9%A2%85%E4%B8%BB"
+  },
+  "5060": {
+   "file": "avatar/5060.png",
+   "match": "exact_name",
+   "source_name": "风暴酷拉",
+   "source_url": "https://wiki.biligame.com/nrc/%E9%A3%8E%E6%9A%B4%E9%85%B7%E6%8B%89"
+  },
+  "5061": {
+   "file": "avatar/5061.png",
+   "match": "exact_name",
+   "source_name": "武斗酷猫",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%AD%A6%E6%96%97%E9%85%B7%E7%8C%AB"
+  },
+  "5062": {
+   "file": "avatar/5062.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "暮风隐者（金黄的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%9A%AE%E9%A3%8E%E9%9A%90%E8%80%85%EF%BC%88%E9%87%91%E9%BB%84%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5063": {
+   "file": "avatar/5063.png",
+   "match": "exact_name",
+   "source_name": "烈焰狂战士",
+   "source_url": "https://wiki.biligame.com/nrc/%E7%83%88%E7%84%B0%E7%8B%82%E6%88%98%E5%A3%AB"
+  },
+  "5064": {
+   "file": "avatar/5064.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "满月砣（上弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%BB%A1%E6%9C%88%E7%A0%A3%EF%BC%88%E4%B8%8A%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  },
+  "5065": {
+   "file": "avatar/5065.png",
+   "match": "name_prefix_shared_avatar",
+   "source_name": "满月砣（上弦的样子）",
+   "source_url": "https://wiki.biligame.com/nrc/%E6%BB%A1%E6%9C%88%E7%A0%A3%EF%BC%88%E4%B8%8A%E5%BC%A6%E7%9A%84%E6%A0%B7%E5%AD%90%EF%BC%89"
+  }
+ },
+ "coverage": {
+  "total": 629,
+  "matched": 585,
+  "missing": [
+   "3042",
+   "3049",
+   "3237",
+   "3290",
+   "3291",
+   "3292",
+   "3293",
+   "3295",
+   "3299",
+   "3301",
+   "3302",
+   "3502",
+   "3507",
+   "3508",
+   "3511",
+   "3517",
+   "3518",
+   "3528",
+   "3531",
+   "3535",
+   "3537",
+   "3538",
+   "3542",
+   "3545",
+   "3552",
+   "3553",
+   "3556",
+   "3559",
+   "3565",
+   "3566",
+   "3569",
+   "5010",
+   "5013",
+   "5016",
+   "5018",
+   "5020",
+   "5021",
+   "5024",
+   "5026",
+   "5030",
+   "5033",
+   "5034",
+   "5066",
+   "5067"
+  ],
+  "by_match": {
+   "petbase_id": 502,
+   "direct_petbase_id": 27,
+   "exact_name": 30,
+   "name_prefix_shared_avatar": 26
+  }
+ },
+ "total_bytes": 7474157
+}

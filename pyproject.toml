@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "roco-spark-arena"
+version = "0.1.0"
+description = "星辉推演台 — 基于 roco-arena 引擎的《洛克王国：世界》PVP 推演、队伍与逐帧复盘工作台"
+readme = "README.md"
+keywords = ["roco-kingdom", "battle-sim", "pvp", "replay"]
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.7",
+  "PyYAML>=6",
+  "numpy>=1.26",
+  "gymnasium>=1.0",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.30",
+  "pycryptodome>=3.20",
+]
+
+[project.urls]
+Homepage = "https://github.com/FeiQ825/roco-arena"
+Upstream = "https://github.com/FeiQ825/roco-arena"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+roco-arena = "roco_arena.__main__:main"
+roco-spark = "roco_arena.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roco_arena"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

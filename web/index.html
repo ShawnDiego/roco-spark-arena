@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14212b">
+  <meta name="description" content="星辉推演台 —— 基于官方数据的《洛克王国：世界》PVP 战术模拟与复盘工具。">
+  <title>星辉推演台 · 洛克王国世界 PVP 模拟器</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314212b'/%3E%3Cpath d='M32 8l5.5 18.5L56 32l-18.5 5.5L32 56l-5.5-18.5L8 32l18.5-5.5z' fill='%23dfff5e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css?v=1">
+  <script src="/app.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#view">跳到主要内容</a>
+  <div class="app-shell">
+    <aside class="rail" aria-label="主导航">
+      <a class="brand" href="#/home" aria-label="星辉推演台首页">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-copy"><b>星辉<br>推演台</b><small>STARLIGHT LAB</small></span>
+      </a>
+
+      <nav class="rail-nav">
+        <a href="#/home" data-nav="home"><span>01</span><b>总览</b><small>Overview</small></a>
+        <a href="#/arena" data-nav="arena"><span>02</span><b>推演台</b><small>Match</small></a>
+        <a href="#/teams" data-nav="teams"><span>03</span><b>队伍工坊</b><small>Roster</small></a>
+        <a href="#/damage" data-nav="damage"><span>04</span><b>伤害工坊</b><small>Damage</small></a>
+        <a href="#/dex" data-nav="dex"><span>05</span><b>精灵图鉴</b><small>Archive</small></a>
+      </nav>
+
+      <div class="rail-foot">
+        <div class="live"><i></i><span>本地引擎 · 运行中</span></div>
+        <p>同源引擎 / 同 seed 可复现 / 数据仅用于本地研究</p>
+        <span class="rail-edition">EDITION 01 · 2026</span>
+      </div>
+    </aside>
+
+    <div class="app-column">
+      <header class="topbar">
+        <div class="crumbs"><span id="crumb-en">FIELD NOTES</span><i>/</i><b id="crumb-zh">总览</b></div>
+        <div class="topbar-right">
+          <span class="data-pill"><i></i><span id="data-version">载入数据快照…</span></span>
+          <a class="quick-cta" href="#/arena">快速开战 <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <main id="view" tabindex="-1">
+        <section class="boot">
+          <div class="boot-star">✦</div>
+          <p>正在唤醒推演台</p>
+          <div class="boot-line"><i></i></div>
+        </section>
+      </main>
+
+      <footer class="site-foot">
+        <span>星辉推演台 · 社区研究工具，与腾讯 / 魔方工作室无隶属关系</span>
+        <span>引擎与数据来源见项目内的 <code>NOTICE.md</code></span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="精灵详情"></aside>
+  <div id="modal" class="modal-layer" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
