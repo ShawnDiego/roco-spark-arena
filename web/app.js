@@ -36,7 +36,7 @@ const STAT_LABELS = {
 };
 const STAGE_LABELS = { atk: "物理攻击", defense: "物理防御", spatk: "魔法攻击", spdef: "魔法防御", speed: "速度" };
 const STATUS_ZH = { poison: "中毒", burn: "灼烧", freeze: "冻结", leech: "寄生", charge: "引电", lock: "禁止更换", cute: "萌化", stun: "眩晕" };
-const AGENT_ZH = { rule: "策略 AI", random: "随机 AI" };
+const AGENT_ZH = { model: "队伍模型", rule: "策略 AI（规则）", random: "随机 AI" };
 
 const typeColor = (name) => TYPE_COLORS[name] || "#697b84";
 const petImageUrl = (id) => state.images?.avatars?.[String(id)] || "";
@@ -73,7 +73,7 @@ const state = {
   playing: false,
   playTimer: null,
   playDelay: 1700,
-  arena: { mode: "6001", seed: 2026, teamA: null, teamB: null, agentPlayer: "rule", agentOpponent: "rule", busy: false },
+  arena: { mode: "6001", seed: 2026, teamA: null, teamB: null, agentPlayer: "model", agentOpponent: "rule", busy: false },
   dex: { meta: null, items: [], total: 0, q: "", element: null, scope: "player", req: 0, timer: null, loading: false },
   builderCatalog: null,
   wsMode: "library",
@@ -641,6 +641,7 @@ function renderArena() {
           <div class="field">
             <label for="arena-agent-a">我方策略</label>
             <select class="select" id="arena-agent-a" ${state.arena.busy ? "disabled" : ""}>
+              <option value="model" ${state.arena.agentPlayer === "model" ? "selected" : ""}>队伍模型（自动选精灵/出招）</option>
               <option value="rule" ${state.arena.agentPlayer === "rule" ? "selected" : ""}>策略 AI（规则）</option>
               <option value="random" ${state.arena.agentPlayer === "random" ? "selected" : ""}>随机 AI</option>
             </select>
@@ -648,6 +649,7 @@ function renderArena() {
           <div class="field">
             <label for="arena-agent-b">对手策略</label>
             <select class="select" id="arena-agent-b" ${state.arena.busy ? "disabled" : ""}>
+              <option value="model" ${state.arena.agentOpponent === "model" ? "selected" : ""}>队伍模型（自动选精灵/出招）</option>
               <option value="rule" ${state.arena.agentOpponent === "rule" ? "selected" : ""}>策略 AI（规则）</option>
               <option value="random" ${state.arena.agentOpponent === "random" ? "selected" : ""}>随机 AI</option>
             </select>

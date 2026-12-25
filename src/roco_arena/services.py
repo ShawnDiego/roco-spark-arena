@@ -986,5 +986,8 @@ class BattleService:
             from .agents.rule_agent import RuleAgent
             return RuleAgent(side_id, seed=seed,
                              weights_path=ROOT / "configs" / "rules.yaml")
+        if name in ("model", "team_policy"):
+            from .agents.team_policy_agent import TeamPolicyAgent
+            return TeamPolicyAgent(side_id, seed=seed)
         from .agents.random_agent import RandomAgent
         return RandomAgent(side_id, seed=seed)
