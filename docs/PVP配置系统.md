@@ -32,7 +32,7 @@ configs/pvp/
 | `damage` | `crit_enabled` / `accuracy_enabled` / `stab` | 伤害模型开关 |
 | `status` | `typed_damage` | 状态伤害是否走系别出口（官方抓包中毒 tick `dam_type=0`，config0=false） |
 | `energy` | `gather_amount` / `initial` / `max` | 聚能量/初始能量 |
-| `order` | `tie_weights` | 同速权重（默认 [3,2]） |
+| `order` | `tie_weights` | 同速权重（默认 [3,2]；官方未给座位方向，每次对称随机分给双方，先手各 50%） |
 | `marks` | `max_positive` / `max_negative` | 印记上限 |
 | `magic` | `allowed` / `allow_unreleased` / `wish_uses` / `wish_cooldown` | 玩家魔法准入与次数 |
 | `features` | 自由字段 | 特性/形态开关，插件可读 |

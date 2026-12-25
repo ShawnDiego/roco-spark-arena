@@ -40,6 +40,11 @@ class RuleAgent:
         self.side_id = side_id
         self.rng = __import__("random").Random(seed)
         self.w = _load_weights(weights_path)
+        # 连续换人互相追克制会形成死循环：同队镜像时双方每回合都换人，
+        # 甚至 50 回合内一次技能都不放。主动换上一只后，先让它战斗到
+        # 力竭再考虑换人（强制换人不受影响）。
+        self._switch_locked_id: str | None = None
+        self._just_switched = False
 
     def decide(self, obs: BattleObservation, ctx: AgentContext) -> AgentDecision:
         engine = (ctx.tools or {}).get("engine")
@@ -48,13 +53,18 @@ class RuleAgent:
             # 没有引擎上下文时退化为随机（不应发生在 runner 中）
             legal = [a for a in obs.legal_actions if a.kind not in ("wait", "flee")] \
                 or obs.legal_actions
-            return AgentDecision(action=self._pick(legal, self.rng),
-                                 confidence=0.0, rationale="no_engine_ctx")
+            return self._remember(AgentDecision(
+                action=self._pick(legal, self.rng),
+                confidence=0.0, rationale="no_engine_ctx"), obs.turn)
 
         side_id = self.side_id
         enemy_id = "opponent" if side_id == "player" else "player"
         cur = engine.state.sides[side_id].active
         enemy = engine.state.sides[enemy_id].active
+        if self._just_switched:
+            # 这是上次换人后的新上场精灵：锁住它，直到它力竭被换下。
+            self._switch_locked_id = cur.instance_id
+            self._just_switched = False
         dmg_model = DamageModel(data, engine.rules)
 
         best_move = None
@@ -109,7 +119,8 @@ class RuleAgent:
             elif a.kind == "switch":
                 bench_best = self._bench_best_mult(data, engine.state, side_id, enemy)
                 cur_best = self._current_best_mult(data, cur, enemy)
-                if bench_best > cur_best + 0.5:
+                switch_ready = self._switch_locked_id != cur.instance_id
+                if switch_ready and bench_best > cur_best + 0.5:
                     score = self._w("switch_when_countered", 25.0) * (bench_best - cur_best)
                     why = "switch_type_advantage"
             scores.append((score, a, why))
@@ -117,14 +128,22 @@ class RuleAgent:
         if not scores:
             legal = [a for a in obs.legal_actions if a.kind not in ("wait", "flee")] \
                 or obs.legal_actions
-            return AgentDecision(action=self._pick(legal, self.rng), confidence=0.0,
-                                 rationale="no_scores")
+            return self._remember(AgentDecision(
+                action=self._pick(legal, self.rng), confidence=0.0,
+                rationale="no_scores"), obs.turn)
         scores.sort(key=lambda x: x[0], reverse=True)
         score, action, why = scores[0]
-        return AgentDecision(action=action, confidence=min(1.0, max(0.0, score / 100.0)),
-                             rationale=why)
+        return self._remember(AgentDecision(
+            action=action, confidence=min(1.0, max(0.0, score / 100.0)),
+            rationale=why), obs.turn)
 
     # ---- helpers ----
+    def _remember(self, decision: AgentDecision, turn: int) -> AgentDecision:
+        """换人后锁住新上场精灵，避免反复追克制把对局拖成 50 回合平局。"""
+        if decision.action.kind == "switch":
+            self._just_switched = True
+        return decision
+
     def _pick(self, legal, rng):
         return legal[rng.randrange(len(legal))]
 

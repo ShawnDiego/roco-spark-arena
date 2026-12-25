@@ -55,7 +55,8 @@ def test_escape_is_legal_but_random_agent_skips(data):
     assert any(e.get("kind") == "battle_fled" for e in st.events)
 
 
-def test_same_speed_uses_official_weights(data):
+def test_same_speed_tie_break_is_seat_symmetric(data):
+    """官方只有 [3,2]，没有说明权重属于哪一边；同速先手不能被固定给玩家。"""
     _, eng = _battle(data, n=1, seed=12345)
     assert eng.tie_weights == [3, 2]
     wins = 0
@@ -64,8 +65,15 @@ def test_same_speed_uses_official_weights(data):
         first, *_ = eng._determine_order(
             "player", Action("gather"), "opponent", Action("gather"))
         wins += first == "player"
-    # 3:2 → 0.60；允许抽样误差
-    assert 0.55 < wins / n < 0.65, wins / n
+    # 旧实现固定 player=3/opponent=2 时这里是约 0.60（明确座位偏置）。
+    assert 0.48 < wins / n < 0.52, wins / n
+    # 调换实参顺序仍看的是两个座位，不应改变玩家先手概率。
+    wins_swapped = 0
+    for _ in range(n):
+        first, *_ = eng._determine_order(
+            "opponent", Action("gather"), "player", Action("gather"))
+        wins_swapped += first == "player"
+    assert 0.48 < wins_swapped / n < 0.52, wins_swapped / n
 
 
 def test_can_switch_false_blocks_switch_actions(data, monkeypatch):

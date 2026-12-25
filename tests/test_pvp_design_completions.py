@@ -160,17 +160,19 @@ def test_damage_percent_limit_caps_offensive_multiplier(data):
             data.global_config["damage_percent_limit"] = old
 
 
-def test_tie_weights_fixed_to_player_and_deterministic(data):
+def test_tie_weights_are_symmetric_and_deterministic(data):
     p = make_pet(data, "3001", "p", ["7020360"], hp=5000)
     o = make_pet(data, "3001", "o", ["7020360"], hp=5000)
     st, eng = make_battle(data, p, o, seed=123)
     assert eng.tie_weights == [3, 2]
-    assert eng._tie_weights_for_sides("player", "opponent") == (3, 2)
-    assert eng._tie_weights_for_sides("opponent", "player") == (2, 3)
-    first_a = eng._tie_break_first("player", "opponent")
-    first_b = eng._tie_break_first("opponent", "player")
-    assert first_a in ("player", "opponent")
-    assert first_b in ("player", "opponent")
+    firsts = [eng._tie_break_first("player", "opponent") for _ in range(2000)]
+    player_first = firsts.count("player") / len(firsts)
+    # 旧实现用固定 side 绑定 player=w0，约 60% 玩家先手；对称后应为 50%。
+    assert 0.48 < player_first < 0.52, player_first
+    # 同一 seed 重放一致（不是全局随机，不能被外部环境改变）。
+    st2, eng2 = make_battle(data, p, o, seed=123)
+    replay = [eng2._tie_break_first("player", "opponent") for _ in range(2000)]
+    assert replay == firsts
     assert st is not None
 
 
@@ -188,7 +190,7 @@ def test_both_switch_event_records_design_tiebreak(data):
     eng.battle_start()
     eng.step(Action("switch", switch_slot=1), Action("switch", switch_slot=1))
     ev = next(e for e in st.events if e.get("kind") == "switch_both")
-    assert "player=3/opponent=2" in str(ev.get("design") or "")
+    assert "双方各 50%" in str(ev.get("design") or "")
 
 
 def test_effect_1093001_triggers_star_fall_mark(data):

@@ -151,12 +151,18 @@ curl 'http://127.0.0.1:8765/api/spark/builder/catalog' | python3 -m json.tool | 
 
 - 上游回归测试：**987 passed, 1 skipped**（复制自上游、未改断言）。
 - 新增 `tests/test_spark_api.py`：总览数字、手动配队合法性、逐帧区间 / 完整性 / HP 边界、同 seed `state_hash` 一致、历史标记、队伍实例 ID 一致性，分享码往返完整性 / 随机技能模式 / 损坏码拒绝，**官方阵容码解码 / 导入 / 可开战**，以及**头像索引与 PNG 静态资源可读**。
-- 本项目最终全量测试结果：**1001 passed, 1 skipped**（2026-12-25 实测）。
+- 本项目最终全量测试结果：**1002 passed, 1 skipped**（2026-12-25 实测）。
 - 浏览器验收：Chrome via Playwright 完成 5 个页面与核心交互链路（生成两队 → 开战 → 自动播放 / 单步 / 时间线 → 导出 → 伤害试算 → 图鉴抽屉），验证分享码**真实剪贴板复制 → 全新浏览器会话 → 粘贴导入 → 载入推演 → 开战**，也验证了**整段官方分享原文导入**和头像在推演台 / 战报 / 图鉴 / 详情抽屉的正常加载。
 
 ### 已修复：强制换人下的重复力竭扣魔
 
 官方 `config0_official` 开启 `turn.forced_switch_selection` 后，精灵在行动中力竭会先挂起等待换人；原实现让回合末扫描再次命中同一只已力竭精灵，造成同一次力竭重复记 `faint`、重复扣 1 点魔力。4 格魔力只撑 2 次力竭，先手拿到第一杀的一方会异常滚雪球。修复后 `_check_side_faints` 跳过已处于 `forced_switch_pending` 的一方；并在 `tests/test_spark_api.py::test_forced_switch_faint_is_charged_once` 锁定“同一回合同一精灵只触发一次力竭 / 扣魔”。150 场敌方轮换 + A/B 对调复测中，玩家位与对手位各 75 胜，不再有座位偏差。
+
+### 已修复：同速时固定偏袒玩家的 60% 先手
+
+旧实现把 `BATTLE_GLOBAL_CONFIG.battle_Random_speed=[3,2]` 固定解释为 `player=3 / opponent=2`，等于每次「最终速度完全相等」时玩家都有 60% 先手（官方字段并没有给出权重属于哪一边，方向是此前补的 E3 口径）。现保留 3:2 比例，但每次同速先公平随机分配权重，双方最终先手各 50%；`speed_tie` 事件同时记录 `official_weights`、`weights`、`side_order`、`first`。回归测试：`tests/test_pvp_mode_rules.py::test_same_speed_tie_break_is_seat_symmetric`、`tests/test_pvp_design_completions.py::test_tie_weights_are_symmetric_and_deterministic`。普通异速对局不受此规则影响；155 场随机配对里 10 场出现过 `speed_tie`，而 120 场常规 1001/5001 配对的玩家/对手胜场分别为 32:28、28:32。
+
+另外 RuleAgent 的换人打分会在镜像局中互相追克制，旧实现 30 场同队镜像全部 **50 回合零出招**；现在主动换上精灵后会锁场到它力竭，同队镜像已有实际技能释放（20 场平均 72 次 `move_used`、8 次 `switch_out`），但完全相同阵容 + 同一规则 AI 仍会打满 50 回合按血量判平。回归测试：`tests/test_rule_agent.py::test_rule_agent_does_not_switch_every_turn_in_a_mirror`。
 
 ## 已知边界
 

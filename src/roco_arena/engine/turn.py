@@ -595,15 +595,13 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
         # 1. 换人阶段：任一方换人 → 本回合结束；迅捷是特例（入场后自动使用）
         if action_player.is_switch or action_opponent.is_switch:
             if action_player.is_switch and action_opponent.is_switch:
-                # 双方同时换人：入场顺序按速度/同速权重（官方无并列字段；
-                # 不再固定 player 先，保证两侧对称且事件可审计）
+                # 双方同时换人：入场顺序按速度；完全同速走对称随机。
                 first, _, second, _ = self._determine_order(
                     "player", action_player, "opponent", action_opponent)
                 self.log({"kind": "switch_both", "first": first,
-                          "design": "双方同时换人：先比当前速度，完全同速按"
-                                    " player=3/opponent=2 权重（E3 补全）",
+                          "design": "双方同时换人：先比当前速度，完全同速时双方各 50%",
                           "evidence": "BATTLE_GLOBAL_CONFIG.battle_Random_speed；"
-                                      "官方无并列字段"})
+                                      "官方未给权重方向，按对称随机处理"})
                 self._resolve_switch(first, action_player if first == "player" else action_opponent)
                 self._resolve_switch(second, action_player if second == "player" else action_opponent)
             else:
@@ -2848,8 +2846,7 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
             pa = self.state.sides["player"].active
             pb = self.state.sides["opponent"].active
             self.log({"kind": "counter_both",
-                      "note": "双方应对均生效；行动顺序按速度，同速走固定侧权重"
-                              "（player=w0, opponent=w1）",
+                      "note": "双方应对均生效；行动顺序按速度，同速时双方各 50%",
                       "evidence": "E0 应对成功必定先手 + BATTLE_GLOBAL_CONFIG.battle_Random_speed"})
             if pa.effective_speed() == pb.effective_speed():
                 return self._tie_break_first("player", "opponent", "counter_both")
@@ -2963,37 +2960,37 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
 
     # ---------------- 脱离（desc_id=1003，leave.yaml E0 锚定） ----------------
     def _tie_weights_for_sides(self, side_a: str, side_b: str) -> tuple[int, int]:
-        """同速权重按固定阵营语义绑定：player/challenger=w0，opponent/rival=w1。
+        """抽一次对称的同速权重。
 
-        设计口径（E3）：BATTLE_GLOBAL_CONFIG.battle_Random_speed=[3,2] 固定解释为
-        玩家/挑战方 3、对手/应战方 2；不随 `_determine_order` 的实参顺序翻转。
-        未知侧名才回退到调用顺序。
+        官方只给了 BATTLE_GLOBAL_CONFIG.battle_Random_speed=[3,2]，没有给出
+        哪个位置对应玩家。旧实现把 w0 固定绑给 player，等于玩家每次同速都有
+        60% 先手，是明确的座位偏置（也是“我的队总赢”的来源之一）。
+        保留 3:2 比例，但每次同速先用公平硬币决定哪一方拿 w0，因此双方先手
+        概率都是 50%；不再把官方数据的方向编成对玩家有利。
         """
-        w = list(getattr(self, "tie_weights", None) or [1, 1])
-        w0 = max(1, int(w[0])) if w else 1
-        w1 = max(1, int(w[1])) if len(w) > 1 else w0
-
-        def _for_side(side: str) -> int:
-            if side in ("player", "team_a", "a", "challenger"):
-                return w0
-            if side in ("opponent", "team_b", "b", "rival"):
-                return w1
-            return w0 if side == side_a else w1
-
-        return _for_side(side_a), _for_side(side_b)
+        w = [max(1, int(x)) for x in
+             (list(getattr(self, "tie_weights", None) or [1, 1])[:2])]
+        if not w:
+            w = [1, 1]
+        if len(w) == 1:
+            w.append(w[0])
+        if w[0] != w[1] and self.rng.random() < 0.5:
+            w[0], w[1] = w[1], w[0]
+        return w[0], w[1]
 
     def _tie_break_first(self, side_a: str, side_b: str,
                          context: str | None = None) -> str:
-        """完全同速时按固定侧权重抽先手，并记录统一 speed_tie 事件。"""
+        """完全同速时用对称权重抽先手：双方先手概率各 50%。"""
         wa, wb = self._tie_weights_for_sides(side_a, side_b)
         first = self.rng.choices((side_a, side_b), weights=(wa, wb))[0]
         payload = {
             "kind": "speed_tie",
             "weights": [wa, wb],
+            "official_weights": list(self.tie_weights),
             "side_order": [side_a, side_b],
             "first": first,
-            "design": "player/challenger=w0, opponent/rival=w1",
-            "evidence": "E0 BATTLE_GLOBAL_CONFIG.battle_Random_speed；方向为 E3 设计口径",
+            "design": "官方未给权重方向：每次同速公平随机分配给双方，先手各 50%",
+            "evidence": "BATTLE_GLOBAL_CONFIG.battle_Random_speed；对未定义的 seat 方向作对称化",
         }
         if context:
             payload["context"] = context
@@ -3015,8 +3012,7 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
             return side_a, action_a, side_b, action_b
         if (pri_a, spd_a) < (pri_b, spd_b):
             return side_b, action_b, side_a, action_a
-        # 同速：BATTLE_GLOBAL_CONFIG.battle_Random_speed=[3,2]（E0）。
-        # 权重绑定 player/challenger=3、opponent/rival=2（E3 方向设计）。
+        # 同速：官方只给 [3,2]，没给权重方向。每次先随机分配，避免固定偏玩家。
         first = self._tie_break_first(side_a, side_b)
         if first == side_a:
             return side_a, action_a, side_b, action_b

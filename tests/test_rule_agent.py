@@ -12,8 +12,12 @@ import pytest
 
 from roco_arena.agents.random_agent import RandomAgent
 from roco_arena.agents.rule_agent import RuleAgent
-from roco_arena.engine import (BattleState, CombatantState, EngineData, MoveSlot,
-                               SideState, StatBlock)
+from roco_arena.agents.base import AgentContext
+from roco_arena.agents.bridge import observation_from_state, to_engine_action
+from roco_arena.engine import (BattleEngine, BattleState, CombatantState,
+                               EngineData, FieldState, MoveSlot, SideState,
+                               StatBlock)
+from roco_arena.engine.state import Action
 from roco_arena.engine.runner import run_battle
 
 PLAIN = "7020360"        # 抓挠
@@ -51,3 +55,48 @@ def test_rule_agent_battle_has_no_agent_error(data):
     assert res.steps > 0
     assert not any(e.get("kind") == "agent_error" for e in res.events), [
         e for e in res.events if e.get("kind") == "agent_error"][:3]
+
+
+def _typed_pet(data, iid, element, move_id):
+    pet = _pet(data, iid, [move_id])
+    pet.elements = [element]
+    return pet
+
+
+def test_rule_agent_does_not_switch_every_turn_in_a_mirror(data):
+    """换人克制追到停不下来会让镜像 50 回合零出招；换上新宠物后要锁住它。"""
+    from tests.helpers import make_pet
+
+    grass_moves = [m for m in data.moves.values()
+                   if m.element == "草" and m.is_attack()
+                   and m.power_params and (m.power_params[0] or 0) > 0]
+    water_moves = [m for m in data.moves.values()
+                   if m.element == "水" and m.is_attack()
+                   and m.power_params and (m.power_params[0] or 0) > 0]
+    grass = _typed_pet(data, "p-grass", "草", grass_moves[0].skill_id)
+    water = _typed_pet(data, "p-water", "水", water_moves[0].skill_id)
+    enemy = make_pet(data, "3001", "e-fire", [grass_moves[0].skill_id])
+    enemy.elements = ["火"]
+    st = BattleState(battle_id="rule-switch", mode_id="1001")
+    st.sides["player"] = SideState("player", "A", [grass, water], 0, 4)
+    st.sides["opponent"] = SideState("opponent", "B", [enemy], 0, 4)
+    st.field = FieldState()
+    eng = BattleEngine(st, data, seed=4)
+    eng.battle_start()
+    agent = RuleAgent("player", seed=4)
+    ctx = AgentContext(seed=4, tools={"engine": eng, "data": data})
+
+    legal = eng.legal_actions("player")
+    assert any(a.kind == "switch" for a in legal)
+    first = agent.decide(observation_from_state(st, "player", legal), ctx)
+    assert first.action.kind == "switch"          # 草被火克制 → 换水上来
+    eng.step(to_engine_action(first, legal), Action("gather"))
+    assert st.sides["player"].active is water
+
+    # 把对手改成水，制造“换上来的水又被草克制”的循环诱因。
+    enemy.elements = ["水"]
+    legal = eng.legal_actions("player")
+    assert any(a.kind == "switch" for a in legal)
+    second = agent.decide(observation_from_state(st, "player", legal), ctx)
+    assert second.action.kind != "switch", (
+        "刚换上的精灵应锁场，否则双方会无限换人追克制")
