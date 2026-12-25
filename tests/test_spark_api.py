@@ -354,3 +354,35 @@ def test_pet_avatar_assets_and_manifest_are_served(client):
     assert image.status_code == 200
     assert image.headers["content-type"].startswith("image/png")
     assert image.content.startswith(b"\x89PNG\r\n\x1a\n")
+
+
+def test_forced_switch_faint_is_charged_once(client):
+    """A fainted active pet waiting for a substitute must not faint/charge MP twice."""
+    from collections import Counter
+
+    imported = client.post("/api/spark/teams/import-code", json={"code": OFFICIAL_LINEUP_TEXT})
+    assert imported.status_code == 201, imported.text
+    team = imported.json()
+    opponent = _generated_team(client, 7201, size=6, mode="1001")
+    battle = client.post("/api/battles", json={
+        "team_a": team["team_id"], "team_b": opponent["team_id"], "seed": 7201,
+        "mode": "1001", "agent_player": "rule", "agent_opponent": "rule",
+        "capture_frames": True,
+    })
+    assert battle.status_code == 201, battle.text
+    detail = client.get(f"/api/spark/battles/{battle.json()['battle_id']}").json()
+    events = detail["events"]
+    faint_keys = [
+        (e["turn"], (e.get("payload") or {}).get("side"), (e.get("payload") or {}).get("instance_id"))
+        for e in events if e["kind"] == "faint"
+    ]
+    assert faint_keys, "this regression scenario should have at least one faint"
+    assert max(Counter(faint_keys).values()) == 1, "same pet was charged as fainted twice in one turn"
+    for side in ("player", "opponent"):
+        faints = sum(1 for k in faint_keys if k[1] == side)
+        losses = sum(
+            int((e.get("payload") or {}).get("amount") or 0)
+            for e in events if e["kind"] == "mp_lost" and (e.get("payload") or {}).get("side") == side
+        )
+        # This seed's generated/imported teams have no +extra-MP-loss ability; one faint = one MP.
+        assert losses == faints, (side, faints, losses)

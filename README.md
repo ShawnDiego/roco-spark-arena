@@ -151,8 +151,12 @@ curl 'http://127.0.0.1:8765/api/spark/builder/catalog' | python3 -m json.tool | 
 
 - 上游回归测试：**987 passed, 1 skipped**（复制自上游、未改断言）。
 - 新增 `tests/test_spark_api.py`：总览数字、手动配队合法性、逐帧区间 / 完整性 / HP 边界、同 seed `state_hash` 一致、历史标记、队伍实例 ID 一致性，分享码往返完整性 / 随机技能模式 / 损坏码拒绝，**官方阵容码解码 / 导入 / 可开战**，以及**头像索引与 PNG 静态资源可读**。
-- 本项目最终全量测试结果：**1000 passed, 1 skipped**（2026-12-25 实测）。
+- 本项目最终全量测试结果：**1001 passed, 1 skipped**（2026-12-25 实测）。
 - 浏览器验收：Chrome via Playwright 完成 5 个页面与核心交互链路（生成两队 → 开战 → 自动播放 / 单步 / 时间线 → 导出 → 伤害试算 → 图鉴抽屉），验证分享码**真实剪贴板复制 → 全新浏览器会话 → 粘贴导入 → 载入推演 → 开战**，也验证了**整段官方分享原文导入**和头像在推演台 / 战报 / 图鉴 / 详情抽屉的正常加载。
+
+### 已修复：强制换人下的重复力竭扣魔
+
+官方 `config0_official` 开启 `turn.forced_switch_selection` 后，精灵在行动中力竭会先挂起等待换人；原实现让回合末扫描再次命中同一只已力竭精灵，造成同一次力竭重复记 `faint`、重复扣 1 点魔力。4 格魔力只撑 2 次力竭，先手拿到第一杀的一方会异常滚雪球。修复后 `_check_side_faints` 跳过已处于 `forced_switch_pending` 的一方；并在 `tests/test_spark_api.py::test_forced_switch_faint_is_charged_once` 锁定“同一回合同一精灵只触发一次力竭 / 扣魔”。150 场敌方轮换 + A/B 对调复测中，玩家位与对手位各 75 胜，不再有座位偏差。
 
 ## 已知边界
 

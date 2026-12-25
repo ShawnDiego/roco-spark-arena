@@ -2688,6 +2688,11 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
 
     def _check_side_faints(self, side_id: str) -> str | None:
         side = self.state.sides[side_id]
+        # 官方 EnterSelectRidPet 会把力竭的当前精灵留在 active 上，直到下一步
+        # 玩家/Agent 选好替补。它已经被结算过一次；回合末再扫时绝不能重复扣
+        # 魔力或再次触发力竭（否则一次击倒扣 2 点，4 格魔力只撑 2 次力竭）。
+        if side.forced_switch_pending:
+            return None
         cur = side.active
         if cur.is_alive():
             return None
@@ -4082,4 +4087,3 @@ class BattleEngine(MagicMixin, StatusMixin, SwitchMixin):
         self.state.phase = "battle_end"
         self.log({"kind": "battle_end", "winner": winner, "turn": self.state.turn})
         return winner
-
