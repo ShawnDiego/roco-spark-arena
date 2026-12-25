@@ -890,6 +890,9 @@ function narrateEvent(e, ctx) {
       return base("☼", `天气变为 <b>${esc(ctx.weatherName(p.weather))}</b>`, p.remaining_turns ? `预计持续 ${p.remaining_turns} 回合` : "");
     case "magic_used":
       return base("✦", `${esc(ctx.sideLabel(p.side))} 使用玩家魔法 <b>${esc(p.name_zh || p.name || p.magic_id)}</b>`, "玩家魔法在此时点结算。");
+    case "gather":
+      return base("E", `${esc(ctx.sideLabel(p.side))} · <b>聚能（充能）</b>`,
+        `本回合行动：聚能，能量 +${esc(p.amount ?? 0)}。聚能占用本回合行动，不是空过。`, "good");
     case "agent_error":
       return base("!", `<b>${esc(ctx.sideLabel(p.side))} AI 决策异常，已使用兜底动作</b>`, esc(p.error || ""), "hot");
     case "battle_end": {
@@ -926,6 +929,16 @@ function frameEvents(bd, frame) {
   return bd.events.filter((e) => Number(e.seq) >= Number(frame.event_from ?? 0) && Number(e.seq) < Number(frame.event_to ?? 0));
 }
 
+function frameTurn(frame, bd) {
+  // A snapshot is taken after state.turn has already advanced. For display,
+  // label it with the turn of the events it actually contains (forced-switch
+  // snapshots stay on the same turn, so do not just subtract 1).
+  const turns = frameEvents(bd, frame)
+    .map((e) => Number((e.payload || e).turn ?? e.turn))
+    .filter((n) => Number.isFinite(n) && n > 0);
+  return turns.length ? Math.max(...turns) : (Number(frame.turn) || 1);
+}
+
 function frameSummary(frame, bd, ctx) {
   if (frame.index === 0) return "开场读盘";
   if (frame.finished) return "终局结算";
@@ -940,7 +953,7 @@ function frameSummary(frame, bd, ctx) {
   if (switched) return `${ctx.nameOf((switched.payload || switched).instance_id)} 登场`;
   const ended = evs.find((e) => e.kind === "battle_end");
   if (ended) return "推演结束";
-  return `第 ${frame.turn} 回合 · 状态变化`;
+  return `第 ${frameTurn(frame, bd)} 回合 · 状态变化`;
 }
 
 function lifePips(current, max, side) {
@@ -1049,24 +1062,25 @@ function renderTheater() {
   }));
   const final = Boolean(frame.finished || state.frame === frames.length - 1);
   const mode = getArenaMode(bd.mode_id) || bd.mode || {};
-  const headline = frame.index === 0 ? "开场，先读阵。" : (final ? "终局，胜负已分。" : `第 ${pad2(frame.turn)} 回合，读招。`);
+  const shownTurn = frameTurn(frame, bd);
+  const headline = frame.index === 0 ? "开场，先读阵。" : (final ? "终局，胜负已分。" : `第 ${pad2(shownTurn)} 回合，读招。`);
   const field = frame.field || {};
   const weather = ctx.weatherName(field.weather);
   const envs = (field.environments || []).map((x) => String(x).replace(/^battle_rule:/, "")).filter(Boolean);
-  const phase = frame.index === 0 ? "OPENING · 开场读盘" : (final ? "FINAL · 推演结束" : `TURN ${pad2(frame.turn)} · 行动结算`);
+  const phase = frame.index === 0 ? "OPENING · 开场读盘" : (final ? "FINAL · 推演结束" : `TURN ${pad2(shownTurn)} · 行动结算`);
   const centerHtml = activeFighter("player", frame, bd, ctx, usedMoves);
   const oppHtml = activeFighter("opponent", frame, bd, ctx, usedMoves);
   const fieldChips = `<span class="board-field-chip">天气 <b>${esc(weather)}</b>${field.weather_turns ? ` · ${field.weather_turns} 回合` : ""}</span>${envs.length ? envs.map((e) => `<span class="board-field-chip">场地 <b>${esc(e)}</b></span>`).join("") : ""}`;
   const winner = frame.winner ?? bd.winner;
   const finalBanner = final ? `<div class="final-banner">
     <div><h3>${winner === "player" ? "我方拿下这一局。" : winner === "opponent" ? "对手赢下这一局。" : "这一局，平分秋色。"}</h3>
-      <small>${esc(modeLabel(mode))} · seed ${esc(bd.seed)} · 第 ${esc(frame.turn)} 回合结束</small></div>
+      <small>${esc(modeLabel(mode))} · seed ${esc(bd.seed)} · 第 ${esc(shownTurn)} 回合结束</small></div>
     <div class="fb-side">${esc(winner === "player" ? bd.teams.a.name : winner === "opponent" ? bd.teams.b.name : "DRAW")}</div>
   </div>` : "";
   const timeline = frames.map((item, index) => `<button type="button" class="timeline-item ${index === state.frame ? "on" : ""}" data-frame="${index}" aria-current="${index === state.frame ? "true" : "false"}">
     <span class="t-no">${item.index === 0 ? "00" : pad2(item.index)}</span>
     <b>${esc(frameSummary(item, bd, ctx))}</b>
-    <small>${item.finished ? "终局" : `第 ${item.turn} 回合`} · ${item.event_from === item.event_to ? "无新事件" : `${item.event_to - item.event_from} 条记录`}</small>
+    <small>${item.finished ? "终局" : `第 ${frameTurn(item, bd)} 回合`} · ${item.event_from === item.event_to ? "无新事件" : `${item.event_to - item.event_from} 条记录`}</small>
   </button>`).join("");
   const stateHash = bd.result?.state_hash ? String(bd.result.state_hash).slice(0, 12) : "—";
   const agents = bd.result?.agents;
@@ -1101,7 +1115,7 @@ function renderTheater() {
           <div class="board-grid">
             ${centerHtml}
             <div class="board-vs">
-              <div class="round-badge"><small>ROUND</small><b>${pad2(frame.turn)}</b></div>
+              <div class="round-badge"><small>ROUND</small><b>${pad2(shownTurn)}</b></div>
               <div class="vs-line"></div>
               <div class="vs-weather">天气<b>${esc(weather)}</b>${field.weather_turns ? `剩余 ${esc(field.weather_turns)} 回合` : "无持续效果"}</div>
               <div class="vs-line"></div>
@@ -1137,7 +1151,7 @@ function renderTheater() {
 
         <section class="panel feed-panel">
           <div class="feed-head">
-            <div><h3>这一步，发生了什么</h3><small>第 ${state.frame + 1} 帧 · 第 ${frame.turn} 回合 · ${events.length} 条原始事件</small></div>
+            <div><h3>这一步，发生了什么</h3><small>第 ${state.frame + 1} 帧 · 第 ${shownTurn} 回合 · ${events.length} 条原始事件</small></div>
             <span class="team-size-chip">引擎事件转述</span>
           </div>
           <div class="event-feed">${eventListHtml(events, ctx)}</div>
