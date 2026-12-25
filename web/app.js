@@ -175,9 +175,16 @@ function getArenaMode(modeId = state.arena.mode) {
   return modes.find((m) => String(m.pvp_mode_id) === String(modeId)) || modes[0] || null;
 }
 
+function modeDisplayName(mode) {
+  if (!mode) return "未知模式";
+  if (String(mode.pvp_mode_id) === "1001") return "闪耀大赛 · 标准";
+  if (String(mode.pvp_mode_id) === "5001") return "闪耀大赛 · 排位";
+  return mode.name_zh || mode.pvp_mode_id;
+}
+
 function modeLabel(mode) {
   if (!mode) return "未知模式";
-  return `${mode.name_zh || mode.pvp_mode_id} ${mode.team_num}v${mode.team_num}`;
+  return `${modeDisplayName(mode)} ${mode.team_num}v${mode.team_num}`;
 }
 
 function winnerPerson(winner) {
@@ -588,7 +595,7 @@ function renderArena() {
   if (state.view !== "arena") return;
   const mode = getArenaMode();
   const modes = state.overview.modes || [];
-  const pills = modes.map((m) => `<button class="mode-pill ${String(m.pvp_mode_id) === String(state.arena.mode) ? "on" : ""}" type="button" data-arena-mode="${esc(m.pvp_mode_id)}" ${state.arena.busy ? "disabled" : ""}>${esc(m.name_zh)} · ${m.team_num}v${m.team_num}<em>#${esc(m.pvp_mode_id)}</em></button>`).join("");
+  const pills = modes.map((m) => `<button class="mode-pill ${String(m.pvp_mode_id) === String(state.arena.mode) ? "on" : ""}" type="button" data-arena-mode="${esc(m.pvp_mode_id)}" ${state.arena.busy ? "disabled" : ""} title="${esc(m.desc || "")}">${esc(modeDisplayName(m))} · ${m.team_num}v${m.team_num}<em>#${esc(m.pvp_mode_id)}</em></button>`).join("");
   const a = state.arena.teamA;
   const b = state.arena.teamB;
 
@@ -609,7 +616,7 @@ function renderArena() {
       <div class="chrome-note mono">MODE #${esc(mode.pvp_mode_id)} / ${esc(mode.team_num)}v${esc(mode.team_num)} / ${esc(mode.available_hp)} 魔力</div>
     </div>
     <div class="rules-line">
-      <b>${esc(mode.name_zh)}</b>
+      <b>${esc(modeDisplayName(mode))}</b>
       <span>${esc(mode.desc || "官方 PVP 规则集")}</span>
       <span class="divider"></span><span>队伍 ${mode.team_num} 只</span>
       <span class="divider"></span><span>可用魔力 ${mode.available_hp}</span>
